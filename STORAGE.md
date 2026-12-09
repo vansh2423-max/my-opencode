@@ -36,3 +36,20 @@ signup — I can't create accounts): Cloudflare R2 (10 GB free tier), Backblaze 
 Sources: GitHub Docs — managing large files / repository limits; GitHub Codespaces
 billing (included usage for personal accounts); multiple Dec-2026 corroborations of
 the 10 GiB LFS allowance and 100 MB/2 GB hard blocks.
+
+## Every free way to get more room on GitHub (researched Dec 2026, ranked)
+
+| # | Way | Free capacity | Permanent? | Verdict for us |
+|---|---|---|---|---|
+| 1 | **Release assets** (`studio/publish_final.sh`) | <2 GiB per file, 1,000 assets/release, **no total-size or bandwidth limit** (official docs) | Yes | **Setup done.** Use for FINAL masters only — Releases are for distributing built artifacts, so finished videos fit their purpose. Re-download with `gh release download <tag>` |
+| 2 | **Git LFS** (already configured) | 10 GiB storage + 10 GiB/month bandwidth **per account** (owner pays), 2 GB/file max | Yes | Good for finals under quota; every version re-counts full size. Splitting across repos does **not** multiply it (per-account), and multiple personal accounts violate GitHub ToS — don't |
+| 3 | **Actions cache** | **10 GB per repository**, evicts least-recently-used; entries unused 7 days are deleted (can be configured longer: up to 90 days public / 365 private) | No (temporary) | Only useful as short-term transfer buffer; built for dependencies, not archives. Not automated here |
+| 4 | **Actions artifacts** | Free plan: only **500 MB** storage (shared with Packages); retention ≤90 days public repos | No | Too small for our masters. Skip |
+| 5 | **Student Developer Pack** (if you're a verified student 13+, school email/proof) | GitHub Pro free while a student: Codespaces 120→**180 core-hours** and 15→**20 GB-month**, 3,000 Actions minutes, 2 GB Packages. LFS stays 10 GiB | While a student | Real free upgrade for Codespace headroom. Apply: github.com/settings/education → "Get Student Benefits". No eligibility = doesn't apply |
+| 6 | **Codespace hygiene** | Your 15 GB-month quota counts every codespace's disk **even stopped** (~30-day retention) | — | Delete codespaces you don't use; this machine is 32 GB disk, so one idle codespace already eats the month. This is what "storage full" really was |
+| 7 | **Split across repos** | Regular Git guidance is per-repo (<5 GB); cache is per-repo (10 GB × repos) | Risky | Only multiplies *temporary* cache; LFS and goodwill do not multiply. Not recommended as a strategy |
+
+**Bottom line:** GitHub's own caps can't be raised, but you don't need them raised —
+finals live in Release assets (uncapped total, free) or LFS (10 GiB), working files
+live ephemerally in the Codespace and are deleted each run, and sources stay on
+their share links. Total GitHub cost of this system: $0.
