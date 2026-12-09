@@ -1,0 +1,1 @@
+[1:v]format=rgba,fade=t=in:st=10.56:d=0.25:alpha=1,fade=t=out:st=14.14:d=0.3:alpha=1[ov1];[0:v][ov1]overlay=0:0:enable='between(t,10.56,14.44)'[v1];[v1]subtitles='/workspaces/my-opencode/studio/projects/100k-texas-vs-california/work/retention.ass'[vout]

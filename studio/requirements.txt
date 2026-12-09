@@ -1,0 +1,11 @@
+# Tier A python editing stack (verified in this workspace)
+moviepy>=2.0
+Pillow
+pydub
+srt
+yt-dlp
+edge-tts
+# Tier B (install per project as needed):
+# faster-whisper        # CPU transcription -> captions (or whisper.cpp binary)
+# opencv-python         # tracking / face-aware reframing / scene detection
+# demucs                # vocal-music stem separation

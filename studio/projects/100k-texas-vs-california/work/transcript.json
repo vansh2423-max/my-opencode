@@ -1,0 +1,5800 @@
+{
+ "language": "en",
+ "duration": 435.6693125,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.02,
+   "text": "Same salary, same job, same $100,000, but in California Maya keeps $72,672.",
+   "words": [
+    {
+     "w": "Same",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "salary,",
+     "start": 0.22,
+     "end": 0.7
+    },
+    {
+     "w": "same",
+     "start": 1.18,
+     "end": 1.34
+    },
+    {
+     "w": "job,",
+     "start": 1.34,
+     "end": 1.8
+    },
+    {
+     "w": "same",
+     "start": 2.14,
+     "end": 2.46
+    },
+    {
+     "w": "$100",
+     "start": 2.46,
+     "end": 2.84
+    },
+    {
+     "w": ",000,",
+     "start": 2.84,
+     "end": 3.36
+    },
+    {
+     "w": "but",
+     "start": 3.88,
+     "end": 4.3
+    },
+    {
+     "w": "in",
+     "start": 4.3,
+     "end": 4.4
+    },
+    {
+     "w": "California",
+     "start": 4.4,
+     "end": 5.02
+    },
+    {
+     "w": "Maya",
+     "start": 5.02,
+     "end": 5.38
+    },
+    {
+     "w": "keeps",
+     "start": 5.38,
+     "end": 5.64
+    },
+    {
+     "w": "$72",
+     "start": 5.64,
+     "end": 6.4
+    },
+    {
+     "w": ",672.",
+     "start": 6.4,
+     "end": 8.02
+    }
+   ]
+  },
+  {
+   "start": 8.34,
+   "end": 16.68,
+   "text": "In Texas, $79,180, that is a $6,508 difference from one paycheck layer most people never look",
+   "words": [
+    {
+     "w": "In",
+     "start": 8.34,
+     "end": 8.6
+    },
+    {
+     "w": "Texas,",
+     "start": 8.6,
+     "end": 8.96
+    },
+    {
+     "w": "$79",
+     "start": 9.32,
+     "end": 9.74
+    },
+    {
+     "w": ",180,",
+     "start": 9.74,
+     "end": 10.9
+    },
+    {
+     "w": "that",
+     "start": 11.46,
+     "end": 11.7
+    },
+    {
+     "w": "is",
+     "start": 11.7,
+     "end": 11.8
+    },
+    {
+     "w": "a",
+     "start": 11.8,
+     "end": 11.92
+    },
+    {
+     "w": "$6",
+     "start": 11.92,
+     "end": 12.22
+    },
+    {
+     "w": ",508",
+     "start": 12.22,
+     "end": 13.42
+    },
+    {
+     "w": "difference",
+     "start": 13.42,
+     "end": 14.02
+    },
+    {
+     "w": "from",
+     "start": 14.02,
+     "end": 14.56
+    },
+    {
+     "w": "one",
+     "start": 14.56,
+     "end": 14.8
+    },
+    {
+     "w": "paycheck",
+     "start": 14.8,
+     "end": 15.18
+    },
+    {
+     "w": "layer",
+     "start": 15.18,
+     "end": 15.54
+    },
+    {
+     "w": "most",
+     "start": 15.54,
+     "end": 15.8
+    },
+    {
+     "w": "people",
+     "start": 15.8,
+     "end": 16.12
+    },
+    {
+     "w": "never",
+     "start": 16.12,
+     "end": 16.42
+    },
+    {
+     "w": "look",
+     "start": 16.42,
+     "end": 16.68
+    }
+   ]
+  },
+  {
+   "start": 16.68,
+   "end": 16.94,
+   "text": "at.",
+   "words": [
+    {
+     "w": "at.",
+     "start": 16.68,
+     "end": 16.94
+    }
+   ]
+  },
+  {
+   "start": 17.38,
+   "end": 20.38,
+   "text": "Today we trace both paychecks, line by line.",
+   "words": [
+    {
+     "w": "Today",
+     "start": 17.38,
+     "end": 17.68
+    },
+    {
+     "w": "we",
+     "start": 17.68,
+     "end": 17.9
+    },
+    {
+     "w": "trace",
+     "start": 17.9,
+     "end": 18.14
+    },
+    {
+     "w": "both",
+     "start": 18.14,
+     "end": 18.44
+    },
+    {
+     "w": "paychecks,",
+     "start": 18.44,
+     "end": 19.2
+    },
+    {
+     "w": "line",
+     "start": 19.44,
+     "end": 19.62
+    },
+    {
+     "w": "by",
+     "start": 19.62,
+     "end": 19.92
+    },
+    {
+     "w": "line.",
+     "start": 19.92,
+     "end": 20.38
+    }
+   ]
+  },
+  {
+   "start": 20.84,
+   "end": 26.62,
+   "text": "Quick rules, 2026 rules, single-filer, standard deduction, no pre-tax contributions.",
+   "words": [
+    {
+     "w": "Quick",
+     "start": 20.84,
+     "end": 21.06
+    },
+    {
+     "w": "rules,",
+     "start": 21.06,
+     "end": 21.4
+    },
+    {
+     "w": "2026",
+     "start": 21.72,
+     "end": 22.66
+    },
+    {
+     "w": "rules,",
+     "start": 22.66,
+     "end": 23.1
+    },
+    {
+     "w": "single",
+     "start": 23.34,
+     "end": 23.56
+    },
+    {
+     "w": "-filer,",
+     "start": 23.56,
+     "end": 23.94
+    },
+    {
+     "w": "standard",
+     "start": 24.22,
+     "end": 24.52
+    },
+    {
+     "w": "deduction,",
+     "start": 24.52,
+     "end": 25.04
+    },
+    {
+     "w": "no",
+     "start": 25.26,
+     "end": 25.36
+    },
+    {
+     "w": "pre",
+     "start": 25.36,
+     "end": 25.6
+    },
+    {
+     "w": "-tax",
+     "start": 25.6,
+     "end": 25.96
+    },
+    {
+     "w": "contributions.",
+     "start": 25.96,
+     "end": 26.62
+    }
+   ]
+  },
+  {
+   "start": 27.28,
+   "end": 28.38,
+   "text": "Your stub will differ.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 27.28,
+     "end": 27.5
+    },
+    {
+     "w": "stub",
+     "start": 27.5,
+     "end": 27.8
+    },
+    {
+     "w": "will",
+     "start": 27.8,
+     "end": 28.04
+    },
+    {
+     "w": "differ.",
+     "start": 28.04,
+     "end": 28.38
+    }
+   ]
+  },
+  {
+   "start": 28.38,
+   "end": 29.84,
+   "text": "The structure will not.",
+   "words": [
+    {
+     "w": "The",
+     "start": 28.38,
+     "end": 28.94
+    },
+    {
+     "w": "structure",
+     "start": 28.94,
+     "end": 29.18
+    },
+    {
+     "w": "will",
+     "start": 29.18,
+     "end": 29.54
+    },
+    {
+     "w": "not.",
+     "start": 29.54,
+     "end": 29.84
+    }
+   ]
+  },
+  {
+   "start": 30.3,
+   "end": 32.24,
+   "text": "Layer 1 is federal income tax.",
+   "words": [
+    {
+     "w": "Layer",
+     "start": 30.3,
+     "end": 30.58
+    },
+    {
+     "w": "1",
+     "start": 30.58,
+     "end": 30.86
+    },
+    {
+     "w": "is",
+     "start": 30.86,
+     "end": 31.1
+    },
+    {
+     "w": "federal",
+     "start": 31.1,
+     "end": 31.42
+    },
+    {
+     "w": "income",
+     "start": 31.42,
+     "end": 31.82
+    },
+    {
+     "w": "tax.",
+     "start": 31.82,
+     "end": 32.24
+    }
+   ]
+  },
+  {
+   "start": 32.94,
+   "end": 37.24,
+   "text": "At $100,000, both Maya's pay $13,170.",
+   "words": [
+    {
+     "w": "At",
+     "start": 32.94,
+     "end": 33.08
+    },
+    {
+     "w": "$100",
+     "start": 33.08,
+     "end": 33.48
+    },
+    {
+     "w": ",000,",
+     "start": 33.48,
+     "end": 34.26
+    },
+    {
+     "w": "both",
+     "start": 34.48,
+     "end": 34.82
+    },
+    {
+     "w": "Maya's",
+     "start": 34.82,
+     "end": 35.34
+    },
+    {
+     "w": "pay",
+     "start": 35.34,
+     "end": 35.48
+    },
+    {
+     "w": "$13",
+     "start": 35.48,
+     "end": 35.9
+    },
+    {
+     "w": ",170.",
+     "start": 35.9,
+     "end": 37.24
+    }
+   ]
+  },
+  {
+   "start": 37.96,
+   "end": 38.98,
+   "text": "Why identical?",
+   "words": [
+    {
+     "w": "Why",
+     "start": 37.96,
+     "end": 38.42
+    },
+    {
+     "w": "identical?",
+     "start": 38.42,
+     "end": 38.98
+    }
+   ]
+  },
+  {
+   "start": 39.48,
+   "end": 42.06,
+   "text": "Federal brackets and the standard deduction are national.",
+   "words": [
+    {
+     "w": "Federal",
+     "start": 39.48,
+     "end": 39.68
+    },
+    {
+     "w": "brackets",
+     "start": 39.68,
+     "end": 40.12
+    },
+    {
+     "w": "and",
+     "start": 40.12,
+     "end": 40.36
+    },
+    {
+     "w": "the",
+     "start": 40.36,
+     "end": 40.48
+    },
+    {
+     "w": "standard",
+     "start": 40.48,
+     "end": 40.84
+    },
+    {
+     "w": "deduction",
+     "start": 40.84,
+     "end": 41.38
+    },
+    {
+     "w": "are",
+     "start": 41.38,
+     "end": 41.6
+    },
+    {
+     "w": "national.",
+     "start": 41.6,
+     "end": 42.06
+    }
+   ]
+  },
+  {
+   "start": 42.64,
+   "end": 46.38,
+   "text": "Your state cannot change this layer with chever side of the border you live on.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 42.64,
+     "end": 42.8
+    },
+    {
+     "w": "state",
+     "start": 42.8,
+     "end": 43.06
+    },
+    {
+     "w": "cannot",
+     "start": 43.06,
+     "end": 43.38
+    },
+    {
+     "w": "change",
+     "start": 43.38,
+     "end": 43.8
+    },
+    {
+     "w": "this",
+     "start": 43.8,
+     "end": 44.06
+    },
+    {
+     "w": "layer",
+     "start": 44.06,
+     "end": 44.36
+    },
+    {
+     "w": "with",
+     "start": 44.36,
+     "end": 44.56
+    },
+    {
+     "w": "chever",
+     "start": 44.56,
+     "end": 44.92
+    },
+    {
+     "w": "side",
+     "start": 44.92,
+     "end": 45.22
+    },
+    {
+     "w": "of",
+     "start": 45.22,
+     "end": 45.4
+    },
+    {
+     "w": "the",
+     "start": 45.4,
+     "end": 45.48
+    },
+    {
+     "w": "border",
+     "start": 45.48,
+     "end": 45.68
+    },
+    {
+     "w": "you",
+     "start": 45.68,
+     "end": 45.88
+    },
+    {
+     "w": "live",
+     "start": 45.88,
+     "end": 46.06
+    },
+    {
+     "w": "on.",
+     "start": 46.06,
+     "end": 46.38
+    }
+   ]
+  },
+  {
+   "start": 46.96,
+   "end": 48.0,
+   "text": "Layer 2 is FICA.",
+   "words": [
+    {
+     "w": "Layer",
+     "start": 46.96,
+     "end": 47.1
+    },
+    {
+     "w": "2",
+     "start": 47.1,
+     "end": 47.42
+    },
+    {
+     "w": "is",
+     "start": 47.42,
+     "end": 47.7
+    },
+    {
+     "w": "FICA.",
+     "start": 47.7,
+     "end": 48.0
+    }
+   ]
+  },
+  {
+   "start": 48.54,
+   "end": 52.14,
+   "text": "Social security at 6.2%, 6,200.",
+   "words": [
+    {
+     "w": "Social",
+     "start": 48.54,
+     "end": 48.76
+    },
+    {
+     "w": "security",
+     "start": 48.76,
+     "end": 49.46
+    },
+    {
+     "w": "at",
+     "start": 49.46,
+     "end": 49.66
+    },
+    {
+     "w": "6",
+     "start": 49.66,
+     "end": 49.98
+    },
+    {
+     "w": ".2%,",
+     "start": 49.98,
+     "end": 50.82
+    },
+    {
+     "w": "6",
+     "start": 50.82,
+     "end": 51.36
+    },
+    {
+     "w": ",200.",
+     "start": 51.36,
+     "end": 52.14
+    }
+   ]
+  },
+  {
+   "start": 52.7,
+   "end": 56.0,
+   "text": "Medicare at 1.45%, 1,450.",
+   "words": [
+    {
+     "w": "Medicare",
+     "start": 52.7,
+     "end": 52.94
+    },
+    {
+     "w": "at",
+     "start": 52.94,
+     "end": 53.26
+    },
+    {
+     "w": "1",
+     "start": 53.26,
+     "end": 53.44
+    },
+    {
+     "w": ".45%,",
+     "start": 53.44,
+     "end": 55.02
+    },
+    {
+     "w": "1",
+     "start": 55.02,
+     "end": 55.3
+    },
+    {
+     "w": ",450.",
+     "start": 55.3,
+     "end": 56.0
+    }
+   ]
+  },
+  {
+   "start": 56.0,
+   "end": 62.34,
+   "text": "Together that is $7,650 unchanged from Austin to Los Angeles.",
+   "words": [
+    {
+     "w": "Together",
+     "start": 56.0,
+     "end": 57.18
+    },
+    {
+     "w": "that",
+     "start": 57.18,
+     "end": 57.52
+    },
+    {
+     "w": "is",
+     "start": 57.52,
+     "end": 57.64
+    },
+    {
+     "w": "$7",
+     "start": 57.64,
+     "end": 58.06
+    },
+    {
+     "w": ",650",
+     "start": 58.06,
+     "end": 59.36
+    },
+    {
+     "w": "unchanged",
+     "start": 59.36,
+     "end": 60.44
+    },
+    {
+     "w": "from",
+     "start": 60.44,
+     "end": 60.96
+    },
+    {
+     "w": "Austin",
+     "start": 60.96,
+     "end": 61.38
+    },
+    {
+     "w": "to",
+     "start": 61.38,
+     "end": 61.62
+    },
+    {
+     "w": "Los",
+     "start": 61.62,
+     "end": 61.8
+    },
+    {
+     "w": "Angeles.",
+     "start": 61.8,
+     "end": 62.34
+    }
+   ]
+  },
+  {
+   "start": 62.94,
+   "end": 65.88,
+   "text": "Federal plus FICA, $20,820.",
+   "words": [
+    {
+     "w": "Federal",
+     "start": 62.94,
+     "end": 63.36
+    },
+    {
+     "w": "plus",
+     "start": 63.36,
+     "end": 63.72
+    },
+    {
+     "w": "FICA,",
+     "start": 63.72,
+     "end": 64.06
+    },
+    {
+     "w": "$20",
+     "start": 64.48,
+     "end": 64.72
+    },
+    {
+     "w": ",820.",
+     "start": 64.72,
+     "end": 65.88
+    }
+   ]
+  },
+  {
+   "start": 66.38,
+   "end": 70.04,
+   "text": "Subtract both layers from the salary and something important happens.",
+   "words": [
+    {
+     "w": "Subtract",
+     "start": 66.38,
+     "end": 66.86
+    },
+    {
+     "w": "both",
+     "start": 66.86,
+     "end": 67.18
+    },
+    {
+     "w": "layers",
+     "start": 67.18,
+     "end": 67.54
+    },
+    {
+     "w": "from",
+     "start": 67.54,
+     "end": 67.78
+    },
+    {
+     "w": "the",
+     "start": 67.78,
+     "end": 67.94
+    },
+    {
+     "w": "salary",
+     "start": 67.94,
+     "end": 68.32
+    },
+    {
+     "w": "and",
+     "start": 68.32,
+     "end": 68.76
+    },
+    {
+     "w": "something",
+     "start": 68.76,
+     "end": 69.04
+    },
+    {
+     "w": "important",
+     "start": 69.04,
+     "end": 69.5
+    },
+    {
+     "w": "happens.",
+     "start": 69.5,
+     "end": 70.04
+    }
+   ]
+  },
+  {
+   "start": 70.48,
+   "end": 75.76,
+   "text": "Before state tax even enters, both paychecks stand at $79,180.",
+   "words": [
+    {
+     "w": "Before",
+     "start": 70.48,
+     "end": 70.78
+    },
+    {
+     "w": "state",
+     "start": 70.78,
+     "end": 71.06
+    },
+    {
+     "w": "tax",
+     "start": 71.06,
+     "end": 71.4
+    },
+    {
+     "w": "even",
+     "start": 71.4,
+     "end": 71.8
+    },
+    {
+     "w": "enters,",
+     "start": 71.8,
+     "end": 72.18
+    },
+    {
+     "w": "both",
+     "start": 72.66,
+     "end": 72.86
+    },
+    {
+     "w": "paychecks",
+     "start": 72.86,
+     "end": 73.48
+    },
+    {
+     "w": "stand",
+     "start": 73.48,
+     "end": 73.76
+    },
+    {
+     "w": "at",
+     "start": 73.76,
+     "end": 73.92
+    },
+    {
+     "w": "$79",
+     "start": 73.92,
+     "end": 74.36
+    },
+    {
+     "w": ",180.",
+     "start": 74.36,
+     "end": 75.76
+    }
+   ]
+  },
+  {
+   "start": 76.36,
+   "end": 78.82,
+   "text": "Per month that is $6,598.",
+   "words": [
+    {
+     "w": "Per",
+     "start": 76.36,
+     "end": 76.48
+    },
+    {
+     "w": "month",
+     "start": 76.48,
+     "end": 76.64
+    },
+    {
+     "w": "that",
+     "start": 76.64,
+     "end": 76.94
+    },
+    {
+     "w": "is",
+     "start": 76.94,
+     "end": 77.08
+    },
+    {
+     "w": "$6",
+     "start": 77.08,
+     "end": 77.4
+    },
+    {
+     "w": ",598.",
+     "start": 77.4,
+     "end": 78.82
+    }
+   ]
+  },
+  {
+   "start": 78.82,
+   "end": 84.72,
+   "text": "Buickly, about $3,045 identical in both states so far.",
+   "words": [
+    {
+     "w": "Buickly,",
+     "start": 78.82,
+     "end": 80.14
+    },
+    {
+     "w": "about",
+     "start": 80.4,
+     "end": 80.58
+    },
+    {
+     "w": "$3",
+     "start": 80.58,
+     "end": 81.02
+    },
+    {
+     "w": ",045",
+     "start": 81.02,
+     "end": 81.96
+    },
+    {
+     "w": "identical",
+     "start": 81.96,
+     "end": 83.02
+    },
+    {
+     "w": "in",
+     "start": 83.02,
+     "end": 83.32
+    },
+    {
+     "w": "both",
+     "start": 83.32,
+     "end": 83.56
+    },
+    {
+     "w": "states",
+     "start": 83.56,
+     "end": 83.94
+    },
+    {
+     "w": "so",
+     "start": 83.94,
+     "end": 84.3
+    },
+    {
+     "w": "far.",
+     "start": 84.3,
+     "end": 84.72
+    }
+   ]
+  },
+  {
+   "start": 85.06,
+   "end": 91.6,
+   "text": "So if Texas and California pay stubs start identical, where does the $6,500 gap open?",
+   "words": [
+    {
+     "w": "So",
+     "start": 85.06,
+     "end": 85.34
+    },
+    {
+     "w": "if",
+     "start": 85.34,
+     "end": 85.5
+    },
+    {
+     "w": "Texas",
+     "start": 85.5,
+     "end": 85.86
+    },
+    {
+     "w": "and",
+     "start": 85.86,
+     "end": 86.14
+    },
+    {
+     "w": "California",
+     "start": 86.14,
+     "end": 86.76
+    },
+    {
+     "w": "pay",
+     "start": 86.76,
+     "end": 87.1
+    },
+    {
+     "w": "stubs",
+     "start": 87.1,
+     "end": 87.58
+    },
+    {
+     "w": "start",
+     "start": 87.58,
+     "end": 87.9
+    },
+    {
+     "w": "identical,",
+     "start": 87.9,
+     "end": 88.44
+    },
+    {
+     "w": "where",
+     "start": 88.74,
+     "end": 89.06
+    },
+    {
+     "w": "does",
+     "start": 89.06,
+     "end": 89.22
+    },
+    {
+     "w": "the",
+     "start": 89.22,
+     "end": 89.38
+    },
+    {
+     "w": "$6",
+     "start": 89.38,
+     "end": 89.7
+    },
+    {
+     "w": ",500",
+     "start": 89.7,
+     "end": 90.56
+    },
+    {
+     "w": "gap",
+     "start": 90.56,
+     "end": 91.14
+    },
+    {
+     "w": "open?",
+     "start": 91.14,
+     "end": 91.6
+    }
+   ]
+  },
+  {
+   "start": 92.2,
+   "end": 95.58,
+   "text": "It opens in layer 3, the only layer that moves when you move.",
+   "words": [
+    {
+     "w": "It",
+     "start": 92.2,
+     "end": 92.26
+    },
+    {
+     "w": "opens",
+     "start": 92.26,
+     "end": 92.62
+    },
+    {
+     "w": "in",
+     "start": 92.62,
+     "end": 92.84
+    },
+    {
+     "w": "layer",
+     "start": 92.84,
+     "end": 93.04
+    },
+    {
+     "w": "3,",
+     "start": 93.04,
+     "end": 93.4
+    },
+    {
+     "w": "the",
+     "start": 93.62,
+     "end": 93.7
+    },
+    {
+     "w": "only",
+     "start": 93.7,
+     "end": 93.98
+    },
+    {
+     "w": "layer",
+     "start": 93.98,
+     "end": 94.32
+    },
+    {
+     "w": "that",
+     "start": 94.32,
+     "end": 94.48
+    },
+    {
+     "w": "moves",
+     "start": 94.48,
+     "end": 94.82
+    },
+    {
+     "w": "when",
+     "start": 94.82,
+     "end": 95.08
+    },
+    {
+     "w": "you",
+     "start": 95.08,
+     "end": 95.2
+    },
+    {
+     "w": "move.",
+     "start": 95.2,
+     "end": 95.58
+    }
+   ]
+  },
+  {
+   "start": 96.04,
+   "end": 99.32,
+   "text": "California has two of them, Texas on wages has none.",
+   "words": [
+    {
+     "w": "California",
+     "start": 96.04,
+     "end": 96.58
+    },
+    {
+     "w": "has",
+     "start": 96.58,
+     "end": 96.96
+    },
+    {
+     "w": "two",
+     "start": 96.96,
+     "end": 97.2
+    },
+    {
+     "w": "of",
+     "start": 97.2,
+     "end": 97.32
+    },
+    {
+     "w": "them,",
+     "start": 97.32,
+     "end": 97.46
+    },
+    {
+     "w": "Texas",
+     "start": 97.82,
+     "end": 98.1
+    },
+    {
+     "w": "on",
+     "start": 98.1,
+     "end": 98.44
+    },
+    {
+     "w": "wages",
+     "start": 98.44,
+     "end": 98.74
+    },
+    {
+     "w": "has",
+     "start": 98.74,
+     "end": 99.08
+    },
+    {
+     "w": "none.",
+     "start": 99.08,
+     "end": 99.32
+    }
+   ]
+  },
+  {
+   "start": 99.92,
+   "end": 107.0,
+   "text": "First, the obvious one, California personal income tax on this salary, about $5,208 for",
+   "words": [
+    {
+     "w": "First,",
+     "start": 99.92,
+     "end": 100.16
+    },
+    {
+     "w": "the",
+     "start": 100.34,
+     "end": 100.42
+    },
+    {
+     "w": "obvious",
+     "start": 100.42,
+     "end": 100.82
+    },
+    {
+     "w": "one,",
+     "start": 100.82,
+     "end": 101.16
+    },
+    {
+     "w": "California",
+     "start": 101.58,
+     "end": 102.02
+    },
+    {
+     "w": "personal",
+     "start": 102.02,
+     "end": 102.6
+    },
+    {
+     "w": "income",
+     "start": 102.6,
+     "end": 103.0
+    },
+    {
+     "w": "tax",
+     "start": 103.0,
+     "end": 103.4
+    },
+    {
+     "w": "on",
+     "start": 103.4,
+     "end": 103.86
+    },
+    {
+     "w": "this",
+     "start": 103.86,
+     "end": 104.02
+    },
+    {
+     "w": "salary,",
+     "start": 104.02,
+     "end": 104.48
+    },
+    {
+     "w": "about",
+     "start": 104.84,
+     "end": 105.04
+    },
+    {
+     "w": "$5",
+     "start": 105.04,
+     "end": 105.5
+    },
+    {
+     "w": ",208",
+     "start": 105.5,
+     "end": 106.42
+    },
+    {
+     "w": "for",
+     "start": 106.42,
+     "end": 107.0
+    }
+   ]
+  },
+  {
+   "start": 107.0,
+   "end": 107.42,
+   "text": "the year.",
+   "words": [
+    {
+     "w": "the",
+     "start": 107.0,
+     "end": 107.12
+    },
+    {
+     "w": "year.",
+     "start": 107.12,
+     "end": 107.42
+    }
+   ]
+  },
+  {
+   "start": 107.42,
+   "end": 109.66,
+   "text": "It is progressive, not flat.",
+   "words": [
+    {
+     "w": "It",
+     "start": 107.42,
+     "end": 108.1
+    },
+    {
+     "w": "is",
+     "start": 108.1,
+     "end": 108.22
+    },
+    {
+     "w": "progressive,",
+     "start": 108.22,
+     "end": 108.76
+    },
+    {
+     "w": "not",
+     "start": 109.04,
+     "end": 109.26
+    },
+    {
+     "w": "flat.",
+     "start": 109.26,
+     "end": 109.66
+    }
+   ]
+  },
+  {
+   "start": 110.22,
+   "end": 116.88,
+   "text": "At 100,000 the marginal rate is 9.3%, but the effective rate is only about 5.2.",
+   "words": [
+    {
+     "w": "At",
+     "start": 110.22,
+     "end": 110.46
+    },
+    {
+     "w": "100",
+     "start": 110.46,
+     "end": 110.82
+    },
+    {
+     "w": ",000",
+     "start": 110.82,
+     "end": 111.3
+    },
+    {
+     "w": "the",
+     "start": 111.3,
+     "end": 111.42
+    },
+    {
+     "w": "marginal",
+     "start": 111.42,
+     "end": 111.8
+    },
+    {
+     "w": "rate",
+     "start": 111.8,
+     "end": 112.1
+    },
+    {
+     "w": "is",
+     "start": 112.1,
+     "end": 112.32
+    },
+    {
+     "w": "9",
+     "start": 112.32,
+     "end": 112.6
+    },
+    {
+     "w": ".3%,",
+     "start": 112.6,
+     "end": 113.7
+    },
+    {
+     "w": "but",
+     "start": 113.7,
+     "end": 114.22
+    },
+    {
+     "w": "the",
+     "start": 114.22,
+     "end": 114.38
+    },
+    {
+     "w": "effective",
+     "start": 114.38,
+     "end": 114.74
+    },
+    {
+     "w": "rate",
+     "start": 114.74,
+     "end": 115.04
+    },
+    {
+     "w": "is",
+     "start": 115.04,
+     "end": 115.28
+    },
+    {
+     "w": "only",
+     "start": 115.28,
+     "end": 115.5
+    },
+    {
+     "w": "about",
+     "start": 115.5,
+     "end": 115.76
+    },
+    {
+     "w": "5",
+     "start": 115.76,
+     "end": 116.24
+    },
+    {
+     "w": ".2.",
+     "start": 116.24,
+     "end": 116.88
+    }
+   ]
+  },
+  {
+   "start": 117.38,
+   "end": 118.44,
+   "text": "That distinction matters.",
+   "words": [
+    {
+     "w": "That",
+     "start": 117.38,
+     "end": 117.62
+    },
+    {
+     "w": "distinction",
+     "start": 117.62,
+     "end": 118.02
+    },
+    {
+     "w": "matters.",
+     "start": 118.02,
+     "end": 118.44
+    }
+   ]
+  },
+  {
+   "start": 119.02,
+   "end": 121.8,
+   "text": "Nobody pays 9.3% on every dollar.",
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 119.02,
+     "end": 119.28
+    },
+    {
+     "w": "pays",
+     "start": 119.28,
+     "end": 119.62
+    },
+    {
+     "w": "9",
+     "start": 119.62,
+     "end": 119.98
+    },
+    {
+     "w": ".3",
+     "start": 119.98,
+     "end": 120.62
+    },
+    {
+     "w": "%",
+     "start": 120.62,
+     "end": 120.98
+    },
+    {
+     "w": "on",
+     "start": 120.98,
+     "end": 121.12
+    },
+    {
+     "w": "every",
+     "start": 121.12,
+     "end": 121.4
+    },
+    {
+     "w": "dollar.",
+     "start": 121.4,
+     "end": 121.8
+    }
+   ]
+  },
+  {
+   "start": 122.28,
+   "end": 125.84,
+   "text": "California takes roughly 5,208 from this paycheck.",
+   "words": [
+    {
+     "w": "California",
+     "start": 122.28,
+     "end": 122.78
+    },
+    {
+     "w": "takes",
+     "start": 122.78,
+     "end": 123.18
+    },
+    {
+     "w": "roughly",
+     "start": 123.18,
+     "end": 123.56
+    },
+    {
+     "w": "5",
+     "start": 123.56,
+     "end": 124.08
+    },
+    {
+     "w": ",208",
+     "start": 124.08,
+     "end": 125.1
+    },
+    {
+     "w": "from",
+     "start": 125.1,
+     "end": 125.3
+    },
+    {
+     "w": "this",
+     "start": 125.3,
+     "end": 125.46
+    },
+    {
+     "w": "paycheck.",
+     "start": 125.46,
+     "end": 125.84
+    }
+   ]
+  },
+  {
+   "start": 126.38,
+   "end": 127.94,
+   "text": "Texas takes zero on wages.",
+   "words": [
+    {
+     "w": "Texas",
+     "start": 126.38,
+     "end": 126.72
+    },
+    {
+     "w": "takes",
+     "start": 126.72,
+     "end": 127.02
+    },
+    {
+     "w": "zero",
+     "start": 127.02,
+     "end": 127.42
+    },
+    {
+     "w": "on",
+     "start": 127.42,
+     "end": 127.64
+    },
+    {
+     "w": "wages.",
+     "start": 127.64,
+     "end": 127.94
+    }
+   ]
+  },
+  {
+   "start": 128.56,
+   "end": 133.82,
+   "text": "No state income tax, no withholding line, nothing to subtract between the federal layer",
+   "words": [
+    {
+     "w": "No",
+     "start": 128.56,
+     "end": 128.8
+    },
+    {
+     "w": "state",
+     "start": 128.8,
+     "end": 129.08
+    },
+    {
+     "w": "income",
+     "start": 129.08,
+     "end": 129.44
+    },
+    {
+     "w": "tax,",
+     "start": 129.44,
+     "end": 129.9
+    },
+    {
+     "w": "no",
+     "start": 130.3,
+     "end": 130.42
+    },
+    {
+     "w": "withholding",
+     "start": 130.42,
+     "end": 131.08
+    },
+    {
+     "w": "line,",
+     "start": 131.08,
+     "end": 131.38
+    },
+    {
+     "w": "nothing",
+     "start": 131.7,
+     "end": 131.96
+    },
+    {
+     "w": "to",
+     "start": 131.96,
+     "end": 132.18
+    },
+    {
+     "w": "subtract",
+     "start": 132.18,
+     "end": 132.6
+    },
+    {
+     "w": "between",
+     "start": 132.6,
+     "end": 133.0
+    },
+    {
+     "w": "the",
+     "start": 133.0,
+     "end": 133.18
+    },
+    {
+     "w": "federal",
+     "start": 133.18,
+     "end": 133.48
+    },
+    {
+     "w": "layer",
+     "start": 133.48,
+     "end": 133.82
+    }
+   ]
+  },
+  {
+   "start": 133.82,
+   "end": 134.8,
+   "text": "and take home pay.",
+   "words": [
+    {
+     "w": "and",
+     "start": 133.82,
+     "end": 134.0
+    },
+    {
+     "w": "take",
+     "start": 134.0,
+     "end": 134.2
+    },
+    {
+     "w": "home",
+     "start": 134.2,
+     "end": 134.5
+    },
+    {
+     "w": "pay.",
+     "start": 134.5,
+     "end": 134.8
+    }
+   ]
+  },
+  {
+   "start": 134.8,
+   "end": 140.92,
+   "text": "But California has a second state layer hiding inside payroll, and most comparisons quietly leave",
+   "words": [
+    {
+     "w": "But",
+     "start": 134.8,
+     "end": 135.48
+    },
+    {
+     "w": "California",
+     "start": 135.48,
+     "end": 135.92
+    },
+    {
+     "w": "has",
+     "start": 135.92,
+     "end": 136.34
+    },
+    {
+     "w": "a",
+     "start": 136.34,
+     "end": 136.48
+    },
+    {
+     "w": "second",
+     "start": 136.48,
+     "end": 136.76
+    },
+    {
+     "w": "state",
+     "start": 136.76,
+     "end": 137.08
+    },
+    {
+     "w": "layer",
+     "start": 137.08,
+     "end": 137.36
+    },
+    {
+     "w": "hiding",
+     "start": 137.36,
+     "end": 137.72
+    },
+    {
+     "w": "inside",
+     "start": 137.72,
+     "end": 138.16
+    },
+    {
+     "w": "payroll,",
+     "start": 138.16,
+     "end": 138.68
+    },
+    {
+     "w": "and",
+     "start": 138.98,
+     "end": 139.18
+    },
+    {
+     "w": "most",
+     "start": 139.18,
+     "end": 139.46
+    },
+    {
+     "w": "comparisons",
+     "start": 139.46,
+     "end": 140.04
+    },
+    {
+     "w": "quietly",
+     "start": 140.04,
+     "end": 140.54
+    },
+    {
+     "w": "leave",
+     "start": 140.54,
+     "end": 140.92
+    }
+   ]
+  },
+  {
+   "start": 140.92,
+   "end": 141.4,
+   "text": "it out.",
+   "words": [
+    {
+     "w": "it",
+     "start": 140.92,
+     "end": 141.12
+    },
+    {
+     "w": "out.",
+     "start": 141.12,
+     "end": 141.4
+    }
+   ]
+  },
+  {
+   "start": 141.76,
+   "end": 143.16,
+   "text": "It is called SDI.",
+   "words": [
+    {
+     "w": "It",
+     "start": 141.76,
+     "end": 141.98
+    },
+    {
+     "w": "is",
+     "start": 141.98,
+     "end": 142.12
+    },
+    {
+     "w": "called",
+     "start": 142.12,
+     "end": 142.4
+    },
+    {
+     "w": "SDI.",
+     "start": 142.4,
+     "end": 143.16
+    }
+   ]
+  },
+  {
+   "start": 143.7,
+   "end": 146.26,
+   "text": "SDI means state disability insurance.",
+   "words": [
+    {
+     "w": "SDI",
+     "start": 143.7,
+     "end": 144.32
+    },
+    {
+     "w": "means",
+     "start": 144.32,
+     "end": 144.74
+    },
+    {
+     "w": "state",
+     "start": 144.74,
+     "end": 145.1
+    },
+    {
+     "w": "disability",
+     "start": 145.1,
+     "end": 145.52
+    },
+    {
+     "w": "insurance.",
+     "start": 145.52,
+     "end": 146.26
+    }
+   ]
+  },
+  {
+   "start": 146.84,
+   "end": 152.54,
+   "text": "In 2026, the employee rate is 1.3% of all wages, with no wage cap.",
+   "words": [
+    {
+     "w": "In",
+     "start": 146.84,
+     "end": 147.02
+    },
+    {
+     "w": "2026,",
+     "start": 147.02,
+     "end": 147.84
+    },
+    {
+     "w": "the",
+     "start": 148.04,
+     "end": 148.1
+    },
+    {
+     "w": "employee",
+     "start": 148.1,
+     "end": 148.58
+    },
+    {
+     "w": "rate",
+     "start": 148.58,
+     "end": 148.9
+    },
+    {
+     "w": "is",
+     "start": 148.9,
+     "end": 149.06
+    },
+    {
+     "w": "1",
+     "start": 149.06,
+     "end": 149.36
+    },
+    {
+     "w": ".3",
+     "start": 149.36,
+     "end": 150.02
+    },
+    {
+     "w": "%",
+     "start": 150.02,
+     "end": 150.36
+    },
+    {
+     "w": "of",
+     "start": 150.36,
+     "end": 150.5
+    },
+    {
+     "w": "all",
+     "start": 150.5,
+     "end": 150.68
+    },
+    {
+     "w": "wages,",
+     "start": 150.68,
+     "end": 151.08
+    },
+    {
+     "w": "with",
+     "start": 151.54,
+     "end": 151.7
+    },
+    {
+     "w": "no",
+     "start": 151.7,
+     "end": 151.92
+    },
+    {
+     "w": "wage",
+     "start": 151.92,
+     "end": 152.28
+    },
+    {
+     "w": "cap.",
+     "start": 152.28,
+     "end": 152.54
+    }
+   ]
+  },
+  {
+   "start": 152.96,
+   "end": 157.02,
+   "text": "On $100,000, that is $1,300 a year.",
+   "words": [
+    {
+     "w": "On",
+     "start": 152.96,
+     "end": 153.16
+    },
+    {
+     "w": "$100",
+     "start": 153.16,
+     "end": 153.6
+    },
+    {
+     "w": ",000,",
+     "start": 153.6,
+     "end": 154.42
+    },
+    {
+     "w": "that",
+     "start": 154.62,
+     "end": 155.04
+    },
+    {
+     "w": "is",
+     "start": 155.04,
+     "end": 155.14
+    },
+    {
+     "w": "$1",
+     "start": 155.14,
+     "end": 155.44
+    },
+    {
+     "w": ",300",
+     "start": 155.44,
+     "end": 156.16
+    },
+    {
+     "w": "a",
+     "start": 156.16,
+     "end": 156.72
+    },
+    {
+     "w": "year.",
+     "start": 156.72,
+     "end": 157.02
+    }
+   ]
+  },
+  {
+   "start": 157.52,
+   "end": 160.92,
+   "text": "$50 every Buickly paycheck, gone before it arrives.",
+   "words": [
+    {
+     "w": "$50",
+     "start": 157.52,
+     "end": 157.96
+    },
+    {
+     "w": "every",
+     "start": 157.96,
+     "end": 158.62
+    },
+    {
+     "w": "Buickly",
+     "start": 158.62,
+     "end": 159.16
+    },
+    {
+     "w": "paycheck,",
+     "start": 159.16,
+     "end": 159.56
+    },
+    {
+     "w": "gone",
+     "start": 159.86,
+     "end": 160.02
+    },
+    {
+     "w": "before",
+     "start": 160.02,
+     "end": 160.38
+    },
+    {
+     "w": "it",
+     "start": 160.38,
+     "end": 160.56
+    },
+    {
+     "w": "arrives.",
+     "start": 160.56,
+     "end": 160.92
+    }
+   ]
+  },
+  {
+   "start": 161.66,
+   "end": 163.56,
+   "text": "Add the two California only layers.",
+   "words": [
+    {
+     "w": "Add",
+     "start": 161.66,
+     "end": 161.78
+    },
+    {
+     "w": "the",
+     "start": 161.78,
+     "end": 161.92
+    },
+    {
+     "w": "two",
+     "start": 161.92,
+     "end": 162.14
+    },
+    {
+     "w": "California",
+     "start": 162.14,
+     "end": 162.76
+    },
+    {
+     "w": "only",
+     "start": 162.76,
+     "end": 163.16
+    },
+    {
+     "w": "layers.",
+     "start": 163.16,
+     "end": 163.56
+    }
+   ]
+  },
+  {
+   "start": 163.56,
+   "end": 168.88,
+   "text": "5,208 plus $1,300 equals $6,508.",
+   "words": [
+    {
+     "w": "5",
+     "start": 163.56,
+     "end": 164.42
+    },
+    {
+     "w": ",208",
+     "start": 164.42,
+     "end": 165.54
+    },
+    {
+     "w": "plus",
+     "start": 165.54,
+     "end": 165.76
+    },
+    {
+     "w": "$1",
+     "start": 165.76,
+     "end": 166.12
+    },
+    {
+     "w": ",300",
+     "start": 166.12,
+     "end": 166.9
+    },
+    {
+     "w": "equals",
+     "start": 166.9,
+     "end": 167.32
+    },
+    {
+     "w": "$6",
+     "start": 167.32,
+     "end": 167.72
+    },
+    {
+     "w": ",508.",
+     "start": 167.72,
+     "end": 168.88
+    }
+   ]
+  },
+  {
+   "start": 169.46,
+   "end": 170.94,
+   "text": "And there is the whole gap.",
+   "words": [
+    {
+     "w": "And",
+     "start": 169.46,
+     "end": 169.96
+    },
+    {
+     "w": "there",
+     "start": 169.96,
+     "end": 170.12
+    },
+    {
+     "w": "is",
+     "start": 170.12,
+     "end": 170.3
+    },
+    {
+     "w": "the",
+     "start": 170.3,
+     "end": 170.42
+    },
+    {
+     "w": "whole",
+     "start": 170.42,
+     "end": 170.66
+    },
+    {
+     "w": "gap.",
+     "start": 170.66,
+     "end": 170.94
+    }
+   ]
+  },
+  {
+   "start": 171.54,
+   "end": 178.26,
+   "text": "Texas take home, $79,180, California, $72,672.",
+   "words": [
+    {
+     "w": "Texas",
+     "start": 171.54,
+     "end": 171.8
+    },
+    {
+     "w": "take",
+     "start": 171.8,
+     "end": 172.12
+    },
+    {
+     "w": "home,",
+     "start": 172.12,
+     "end": 172.48
+    },
+    {
+     "w": "$79",
+     "start": 172.7,
+     "end": 173.18
+    },
+    {
+     "w": ",180,",
+     "start": 173.18,
+     "end": 174.5
+    },
+    {
+     "w": "California,",
+     "start": 175.1,
+     "end": 175.62
+    },
+    {
+     "w": "$72",
+     "start": 175.98,
+     "end": 176.36
+    },
+    {
+     "w": ",672.",
+     "start": 176.36,
+     "end": 178.26
+    }
+   ]
+  },
+  {
+   "start": 178.58,
+   "end": 184.34,
+   "text": "Monthly, Texas keeps $6,598, California, $6,056.",
+   "words": [
+    {
+     "w": "Monthly,",
+     "start": 178.58,
+     "end": 179.14
+    },
+    {
+     "w": "Texas",
+     "start": 179.24,
+     "end": 179.62
+    },
+    {
+     "w": "keeps",
+     "start": 179.62,
+     "end": 179.88
+    },
+    {
+     "w": "$6",
+     "start": 179.88,
+     "end": 180.3
+    },
+    {
+     "w": ",598,",
+     "start": 180.3,
+     "end": 181.78
+    },
+    {
+     "w": "California,",
+     "start": 182.14,
+     "end": 182.74
+    },
+    {
+     "w": "$6",
+     "start": 182.96,
+     "end": 183.24
+    },
+    {
+     "w": ",056.",
+     "start": 183.24,
+     "end": 184.34
+    }
+   ]
+  },
+  {
+   "start": 184.64,
+   "end": 187.76,
+   "text": "Difference, $542 every month.",
+   "words": [
+    {
+     "w": "Difference,",
+     "start": 184.64,
+     "end": 185.2
+    },
+    {
+     "w": "$542",
+     "start": 185.54,
+     "end": 186.62
+    },
+    {
+     "w": "every",
+     "start": 186.62,
+     "end": 187.4
+    },
+    {
+     "w": "month.",
+     "start": 187.4,
+     "end": 187.76
+    }
+   ]
+  },
+  {
+   "start": 188.16,
+   "end": 191.5,
+   "text": "Buickly, the difference is about $250 per paycheck.",
+   "words": [
+    {
+     "w": "Buickly,",
+     "start": 188.16,
+     "end": 188.62
+    },
+    {
+     "w": "the",
+     "start": 188.72,
+     "end": 188.8
+    },
+    {
+     "w": "difference",
+     "start": 188.8,
+     "end": 189.1
+    },
+    {
+     "w": "is",
+     "start": 189.1,
+     "end": 189.34
+    },
+    {
+     "w": "about",
+     "start": 189.34,
+     "end": 189.54
+    },
+    {
+     "w": "$250",
+     "start": 189.54,
+     "end": 190.4
+    },
+    {
+     "w": "per",
+     "start": 190.4,
+     "end": 191.08
+    },
+    {
+     "w": "paycheck.",
+     "start": 191.08,
+     "end": 191.5
+    }
+   ]
+  },
+  {
+   "start": 191.5,
+   "end": 196.64,
+   "text": "Small enough to miss in March, $32,540 over five years.",
+   "words": [
+    {
+     "w": "Small",
+     "start": 191.5,
+     "end": 192.28
+    },
+    {
+     "w": "enough",
+     "start": 192.28,
+     "end": 192.56
+    },
+    {
+     "w": "to",
+     "start": 192.56,
+     "end": 192.78
+    },
+    {
+     "w": "miss",
+     "start": 192.78,
+     "end": 192.96
+    },
+    {
+     "w": "in",
+     "start": 192.96,
+     "end": 193.14
+    },
+    {
+     "w": "March,",
+     "start": 193.14,
+     "end": 193.46
+    },
+    {
+     "w": "$32",
+     "start": 193.86,
+     "end": 194.3
+    },
+    {
+     "w": ",540",
+     "start": 194.3,
+     "end": 195.68
+    },
+    {
+     "w": "over",
+     "start": 195.68,
+     "end": 195.92
+    },
+    {
+     "w": "five",
+     "start": 195.92,
+     "end": 196.26
+    },
+    {
+     "w": "years.",
+     "start": 196.26,
+     "end": 196.64
+    }
+   ]
+  },
+  {
+   "start": 197.06,
+   "end": 198.46,
+   "text": "Now the raise question.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 197.06,
+     "end": 197.42
+    },
+    {
+     "w": "the",
+     "start": 197.42,
+     "end": 197.62
+    },
+    {
+     "w": "raise",
+     "start": 197.62,
+     "end": 197.86
+    },
+    {
+     "w": "question.",
+     "start": 197.86,
+     "end": 198.46
+    }
+   ]
+  },
+  {
+   "start": 198.94,
+   "end": 204.56,
+   "text": "How much must California pay Maya to match the Texas paycheck, not $6,500 more?",
+   "words": [
+    {
+     "w": "How",
+     "start": 198.94,
+     "end": 199.06
+    },
+    {
+     "w": "much",
+     "start": 199.06,
+     "end": 199.26
+    },
+    {
+     "w": "must",
+     "start": 199.26,
+     "end": 199.58
+    },
+    {
+     "w": "California",
+     "start": 199.58,
+     "end": 200.16
+    },
+    {
+     "w": "pay",
+     "start": 200.16,
+     "end": 200.44
+    },
+    {
+     "w": "Maya",
+     "start": 200.44,
+     "end": 200.78
+    },
+    {
+     "w": "to",
+     "start": 200.78,
+     "end": 200.96
+    },
+    {
+     "w": "match",
+     "start": 200.96,
+     "end": 201.24
+    },
+    {
+     "w": "the",
+     "start": 201.24,
+     "end": 201.4
+    },
+    {
+     "w": "Texas",
+     "start": 201.4,
+     "end": 201.7
+    },
+    {
+     "w": "paycheck,",
+     "start": 201.7,
+     "end": 202.16
+    },
+    {
+     "w": "not",
+     "start": 202.7,
+     "end": 202.9
+    },
+    {
+     "w": "$6",
+     "start": 202.9,
+     "end": 203.32
+    },
+    {
+     "w": ",500",
+     "start": 203.32,
+     "end": 204.16
+    },
+    {
+     "w": "more?",
+     "start": 204.16,
+     "end": 204.56
+    }
+   ]
+  },
+  {
+   "start": 205.1,
+   "end": 209.06,
+   "text": "Because the next dollar in California faces roughly $0.40 of combined tax.",
+   "words": [
+    {
+     "w": "Because",
+     "start": 205.1,
+     "end": 205.28
+    },
+    {
+     "w": "the",
+     "start": 205.28,
+     "end": 205.44
+    },
+    {
+     "w": "next",
+     "start": 205.44,
+     "end": 205.64
+    },
+    {
+     "w": "dollar",
+     "start": 205.64,
+     "end": 205.94
+    },
+    {
+     "w": "in",
+     "start": 205.94,
+     "end": 206.1
+    },
+    {
+     "w": "California",
+     "start": 206.1,
+     "end": 206.54
+    },
+    {
+     "w": "faces",
+     "start": 206.54,
+     "end": 207.12
+    },
+    {
+     "w": "roughly",
+     "start": 207.12,
+     "end": 207.48
+    },
+    {
+     "w": "$0",
+     "start": 207.48,
+     "end": 207.72
+    },
+    {
+     "w": ".40",
+     "start": 207.72,
+     "end": 207.88
+    },
+    {
+     "w": "of",
+     "start": 207.88,
+     "end": 208.28
+    },
+    {
+     "w": "combined",
+     "start": 208.28,
+     "end": 208.58
+    },
+    {
+     "w": "tax.",
+     "start": 208.58,
+     "end": 209.06
+    }
+   ]
+  },
+  {
+   "start": 209.62,
+   "end": 216.06,
+   "text": "$22 federal, $9.3 state, $7.65 Fika, $1.3 SDI.",
+   "words": [
+    {
+     "w": "$22",
+     "start": 209.62,
+     "end": 209.96
+    },
+    {
+     "w": "federal,",
+     "start": 209.96,
+     "end": 210.6
+    },
+    {
+     "w": "$9",
+     "start": 210.92,
+     "end": 211.18
+    },
+    {
+     "w": ".3",
+     "start": 211.18,
+     "end": 211.72
+    },
+    {
+     "w": "state,",
+     "start": 211.72,
+     "end": 212.1
+    },
+    {
+     "w": "$7",
+     "start": 212.44,
+     "end": 212.76
+    },
+    {
+     "w": ".65",
+     "start": 212.76,
+     "end": 213.52
+    },
+    {
+     "w": "Fika,",
+     "start": 213.52,
+     "end": 214.2
+    },
+    {
+     "w": "$1",
+     "start": 214.58,
+     "end": 214.8
+    },
+    {
+     "w": ".3",
+     "start": 214.8,
+     "end": 215.38
+    },
+    {
+     "w": "SDI.",
+     "start": 215.38,
+     "end": 216.06
+    }
+   ]
+  },
+  {
+   "start": 216.64,
+   "end": 221.48,
+   "text": "Working backwards, Maya needs roughly $111,000 in California.",
+   "words": [
+    {
+     "w": "Working",
+     "start": 216.64,
+     "end": 217.0
+    },
+    {
+     "w": "backwards,",
+     "start": 217.0,
+     "end": 217.54
+    },
+    {
+     "w": "Maya",
+     "start": 218.14,
+     "end": 218.32
+    },
+    {
+     "w": "needs",
+     "start": 218.32,
+     "end": 218.58
+    },
+    {
+     "w": "roughly",
+     "start": 218.58,
+     "end": 219.0
+    },
+    {
+     "w": "$111",
+     "start": 219.0,
+     "end": 219.86
+    },
+    {
+     "w": ",000",
+     "start": 219.86,
+     "end": 220.68
+    },
+    {
+     "w": "in",
+     "start": 220.68,
+     "end": 220.92
+    },
+    {
+     "w": "California.",
+     "start": 220.92,
+     "end": 221.48
+    }
+   ]
+  },
+  {
+   "start": 221.48,
+   "end": 224.42,
+   "text": "To keep what 100,000 keeps in Texas.",
+   "words": [
+    {
+     "w": "To",
+     "start": 221.48,
+     "end": 222.12
+    },
+    {
+     "w": "keep",
+     "start": 222.12,
+     "end": 222.3
+    },
+    {
+     "w": "what",
+     "start": 222.3,
+     "end": 222.52
+    },
+    {
+     "w": "100",
+     "start": 222.52,
+     "end": 223.02
+    },
+    {
+     "w": ",000",
+     "start": 223.02,
+     "end": 223.52
+    },
+    {
+     "w": "keeps",
+     "start": 223.52,
+     "end": 223.78
+    },
+    {
+     "w": "in",
+     "start": 223.78,
+     "end": 224.12
+    },
+    {
+     "w": "Texas.",
+     "start": 224.12,
+     "end": 224.42
+    }
+   ]
+  },
+  {
+   "start": 225.0,
+   "end": 227.9,
+   "text": "That is the paycheck verdict and Texas wins it clearly.",
+   "words": [
+    {
+     "w": "That",
+     "start": 225.0,
+     "end": 225.28
+    },
+    {
+     "w": "is",
+     "start": 225.28,
+     "end": 225.4
+    },
+    {
+     "w": "the",
+     "start": 225.4,
+     "end": 225.54
+    },
+    {
+     "w": "paycheck",
+     "start": 225.54,
+     "end": 225.86
+    },
+    {
+     "w": "verdict",
+     "start": 225.86,
+     "end": 226.32
+    },
+    {
+     "w": "and",
+     "start": 226.32,
+     "end": 226.58
+    },
+    {
+     "w": "Texas",
+     "start": 226.58,
+     "end": 226.94
+    },
+    {
+     "w": "wins",
+     "start": 226.94,
+     "end": 227.28
+    },
+    {
+     "w": "it",
+     "start": 227.28,
+     "end": 227.48
+    },
+    {
+     "w": "clearly.",
+     "start": 227.48,
+     "end": 227.9
+    }
+   ]
+  },
+  {
+   "start": 228.3,
+   "end": 229.88,
+   "text": "But a paycheck is not a life.",
+   "words": [
+    {
+     "w": "But",
+     "start": 228.3,
+     "end": 228.48
+    },
+    {
+     "w": "a",
+     "start": 228.48,
+     "end": 228.58
+    },
+    {
+     "w": "paycheck",
+     "start": 228.58,
+     "end": 228.9
+    },
+    {
+     "w": "is",
+     "start": 228.9,
+     "end": 229.24
+    },
+    {
+     "w": "not",
+     "start": 229.24,
+     "end": 229.44
+    },
+    {
+     "w": "a",
+     "start": 229.44,
+     "end": 229.56
+    },
+    {
+     "w": "life.",
+     "start": 229.56,
+     "end": 229.88
+    }
+   ]
+  },
+  {
+   "start": 230.4,
+   "end": 232.32,
+   "text": "Taxes you never see on a stub are coming.",
+   "words": [
+    {
+     "w": "Taxes",
+     "start": 230.4,
+     "end": 230.78
+    },
+    {
+     "w": "you",
+     "start": 230.78,
+     "end": 230.94
+    },
+    {
+     "w": "never",
+     "start": 230.94,
+     "end": 231.18
+    },
+    {
+     "w": "see",
+     "start": 231.18,
+     "end": 231.44
+    },
+    {
+     "w": "on",
+     "start": 231.44,
+     "end": 231.58
+    },
+    {
+     "w": "a",
+     "start": 231.58,
+     "end": 231.66
+    },
+    {
+     "w": "stub",
+     "start": 231.66,
+     "end": 231.84
+    },
+    {
+     "w": "are",
+     "start": 231.84,
+     "end": 232.02
+    },
+    {
+     "w": "coming.",
+     "start": 232.02,
+     "end": 232.32
+    }
+   ]
+  },
+  {
+   "start": 232.92,
+   "end": 236.48,
+   "text": "Plot twist, Texas gives back some of the gift through property tax.",
+   "words": [
+    {
+     "w": "Plot",
+     "start": 232.92,
+     "end": 233.12
+    },
+    {
+     "w": "twist,",
+     "start": 233.12,
+     "end": 233.4
+    },
+    {
+     "w": "Texas",
+     "start": 233.88,
+     "end": 234.24
+    },
+    {
+     "w": "gives",
+     "start": 234.24,
+     "end": 234.5
+    },
+    {
+     "w": "back",
+     "start": 234.5,
+     "end": 234.82
+    },
+    {
+     "w": "some",
+     "start": 234.82,
+     "end": 235.06
+    },
+    {
+     "w": "of",
+     "start": 235.06,
+     "end": 235.16
+    },
+    {
+     "w": "the",
+     "start": 235.16,
+     "end": 235.28
+    },
+    {
+     "w": "gift",
+     "start": 235.28,
+     "end": 235.5
+    },
+    {
+     "w": "through",
+     "start": 235.5,
+     "end": 235.78
+    },
+    {
+     "w": "property",
+     "start": 235.78,
+     "end": 236.14
+    },
+    {
+     "w": "tax.",
+     "start": 236.14,
+     "end": 236.48
+    }
+   ]
+  },
+  {
+   "start": 237.12,
+   "end": 244.14,
+   "text": "Effective rates run roughly 1.6% versus roughly 0.6% to 0.8% in California.",
+   "words": [
+    {
+     "w": "Effective",
+     "start": 237.12,
+     "end": 237.7
+    },
+    {
+     "w": "rates",
+     "start": 237.7,
+     "end": 237.84
+    },
+    {
+     "w": "run",
+     "start": 237.84,
+     "end": 238.16
+    },
+    {
+     "w": "roughly",
+     "start": 238.16,
+     "end": 238.54
+    },
+    {
+     "w": "1",
+     "start": 238.54,
+     "end": 238.86
+    },
+    {
+     "w": ".6",
+     "start": 238.86,
+     "end": 239.48
+    },
+    {
+     "w": "%",
+     "start": 239.48,
+     "end": 240.1
+    },
+    {
+     "w": "versus",
+     "start": 240.1,
+     "end": 240.66
+    },
+    {
+     "w": "roughly",
+     "start": 240.66,
+     "end": 241.0
+    },
+    {
+     "w": "0",
+     "start": 241.0,
+     "end": 241.42
+    },
+    {
+     "w": ".6",
+     "start": 241.42,
+     "end": 242.1
+    },
+    {
+     "w": "%",
+     "start": 242.1,
+     "end": 242.34
+    },
+    {
+     "w": "to",
+     "start": 242.34,
+     "end": 242.38
+    },
+    {
+     "w": "0",
+     "start": 242.38,
+     "end": 242.66
+    },
+    {
+     "w": ".8",
+     "start": 242.66,
+     "end": 243.32
+    },
+    {
+     "w": "%",
+     "start": 243.32,
+     "end": 243.46
+    },
+    {
+     "w": "in",
+     "start": 243.46,
+     "end": 243.52
+    },
+    {
+     "w": "California.",
+     "start": 243.52,
+     "end": 244.14
+    }
+   ]
+  },
+  {
+   "start": 244.6,
+   "end": 246.48,
+   "text": "On a $400,000 home.",
+   "words": [
+    {
+     "w": "On",
+     "start": 244.6,
+     "end": 244.84
+    },
+    {
+     "w": "a",
+     "start": 244.84,
+     "end": 244.92
+    },
+    {
+     "w": "$400",
+     "start": 244.92,
+     "end": 245.48
+    },
+    {
+     "w": ",000",
+     "start": 245.48,
+     "end": 245.98
+    },
+    {
+     "w": "home.",
+     "start": 245.98,
+     "end": 246.48
+    }
+   ]
+  },
+  {
+   "start": 247.12,
+   "end": 253.74,
+   "text": "That ballpark is about $6,400 in Texas versus $2,400 to $3,200 in California.",
+   "words": [
+    {
+     "w": "That",
+     "start": 246.92,
+     "end": 247.24
+    },
+    {
+     "w": "ballpark",
+     "start": 247.24,
+     "end": 247.78
+    },
+    {
+     "w": "is",
+     "start": 247.78,
+     "end": 247.98
+    },
+    {
+     "w": "about",
+     "start": 247.98,
+     "end": 248.2
+    },
+    {
+     "w": "$6",
+     "start": 248.2,
+     "end": 248.48
+    },
+    {
+     "w": ",400",
+     "start": 248.48,
+     "end": 249.18
+    },
+    {
+     "w": "in",
+     "start": 249.18,
+     "end": 249.84
+    },
+    {
+     "w": "Texas",
+     "start": 249.84,
+     "end": 250.22
+    },
+    {
+     "w": "versus",
+     "start": 250.22,
+     "end": 250.66
+    },
+    {
+     "w": "$2",
+     "start": 250.66,
+     "end": 251.1
+    },
+    {
+     "w": ",400",
+     "start": 251.1,
+     "end": 251.74
+    },
+    {
+     "w": "to",
+     "start": 251.74,
+     "end": 251.98
+    },
+    {
+     "w": "$3",
+     "start": 251.98,
+     "end": 252.18
+    },
+    {
+     "w": ",200",
+     "start": 252.18,
+     "end": 252.82
+    },
+    {
+     "w": "in",
+     "start": 252.82,
+     "end": 253.06
+    },
+    {
+     "w": "California.",
+     "start": 253.06,
+     "end": 253.74
+    }
+   ]
+  },
+  {
+   "start": 254.24,
+   "end": 257.78,
+   "text": "Suddenly, $3,000 to $4,000 of the gap is back on the table.",
+   "words": [
+    {
+     "w": "Suddenly,",
+     "start": 254.24,
+     "end": 254.6
+    },
+    {
+     "w": "$3",
+     "start": 254.74,
+     "end": 254.9
+    },
+    {
+     "w": ",000",
+     "start": 254.9,
+     "end": 255.08
+    },
+    {
+     "w": "to",
+     "start": 255.08,
+     "end": 255.08
+    },
+    {
+     "w": "$4",
+     "start": 255.08,
+     "end": 255.38
+    },
+    {
+     "w": ",000",
+     "start": 255.38,
+     "end": 255.78
+    },
+    {
+     "w": "of",
+     "start": 255.78,
+     "end": 256.3
+    },
+    {
+     "w": "the",
+     "start": 256.3,
+     "end": 256.46
+    },
+    {
+     "w": "gap",
+     "start": 256.46,
+     "end": 256.66
+    },
+    {
+     "w": "is",
+     "start": 256.66,
+     "end": 256.92
+    },
+    {
+     "w": "back",
+     "start": 256.92,
+     "end": 257.16
+    },
+    {
+     "w": "on",
+     "start": 257.16,
+     "end": 257.36
+    },
+    {
+     "w": "the",
+     "start": 257.36,
+     "end": 257.46
+    },
+    {
+     "w": "table.",
+     "start": 257.46,
+     "end": 257.78
+    }
+   ]
+  },
+  {
+   "start": 258.24,
+   "end": 259.88,
+   "text": "But only if you own property there.",
+   "words": [
+    {
+     "w": "But",
+     "start": 258.24,
+     "end": 258.32
+    },
+    {
+     "w": "only",
+     "start": 258.32,
+     "end": 258.62
+    },
+    {
+     "w": "if",
+     "start": 258.62,
+     "end": 258.82
+    },
+    {
+     "w": "you",
+     "start": 258.82,
+     "end": 258.92
+    },
+    {
+     "w": "own",
+     "start": 258.92,
+     "end": 259.12
+    },
+    {
+     "w": "property",
+     "start": 259.12,
+     "end": 259.54
+    },
+    {
+     "w": "there.",
+     "start": 259.54,
+     "end": 259.88
+    }
+   ]
+  },
+  {
+   "start": 260.5,
+   "end": 264.32,
+   "text": "Renters flip the math again, though landlords price their costs into rent.",
+   "words": [
+    {
+     "w": "Renters",
+     "start": 260.5,
+     "end": 260.8
+    },
+    {
+     "w": "flip",
+     "start": 260.8,
+     "end": 261.0
+    },
+    {
+     "w": "the",
+     "start": 261.0,
+     "end": 261.22
+    },
+    {
+     "w": "math",
+     "start": 261.22,
+     "end": 261.44
+    },
+    {
+     "w": "again,",
+     "start": 261.44,
+     "end": 261.8
+    },
+    {
+     "w": "though",
+     "start": 262.1,
+     "end": 262.26
+    },
+    {
+     "w": "landlords",
+     "start": 262.26,
+     "end": 262.68
+    },
+    {
+     "w": "price",
+     "start": 262.68,
+     "end": 263.12
+    },
+    {
+     "w": "their",
+     "start": 263.12,
+     "end": 263.4
+    },
+    {
+     "w": "costs",
+     "start": 263.4,
+     "end": 263.74
+    },
+    {
+     "w": "into",
+     "start": 263.74,
+     "end": 264.06
+    },
+    {
+     "w": "rent.",
+     "start": 264.06,
+     "end": 264.32
+    }
+   ]
+  },
+  {
+   "start": 264.92,
+   "end": 267.4,
+   "text": "Owners feel Texas property tax directly.",
+   "words": [
+    {
+     "w": "Owners",
+     "start": 264.92,
+     "end": 265.38
+    },
+    {
+     "w": "feel",
+     "start": 265.38,
+     "end": 265.56
+    },
+    {
+     "w": "Texas",
+     "start": 265.56,
+     "end": 265.94
+    },
+    {
+     "w": "property",
+     "start": 265.94,
+     "end": 266.48
+    },
+    {
+     "w": "tax",
+     "start": 266.48,
+     "end": 266.76
+    },
+    {
+     "w": "directly.",
+     "start": 266.76,
+     "end": 267.4
+    }
+   ]
+  },
+  {
+   "start": 267.88,
+   "end": 270.2,
+   "text": "Renters mostly feel California income tax.",
+   "words": [
+    {
+     "w": "Renters",
+     "start": 267.88,
+     "end": 268.16
+    },
+    {
+     "w": "mostly",
+     "start": 268.16,
+     "end": 268.56
+    },
+    {
+     "w": "feel",
+     "start": 268.56,
+     "end": 268.8
+    },
+    {
+     "w": "California",
+     "start": 268.8,
+     "end": 269.48
+    },
+    {
+     "w": "income",
+     "start": 269.48,
+     "end": 269.82
+    },
+    {
+     "w": "tax.",
+     "start": 269.82,
+     "end": 270.2
+    }
+   ]
+  },
+  {
+   "start": 270.88,
+   "end": 273.44,
+   "text": "Sales tax refuses to crown a winner either.",
+   "words": [
+    {
+     "w": "Sales",
+     "start": 270.88,
+     "end": 271.22
+    },
+    {
+     "w": "tax",
+     "start": 271.22,
+     "end": 271.58
+    },
+    {
+     "w": "refuses",
+     "start": 271.58,
+     "end": 272.12
+    },
+    {
+     "w": "to",
+     "start": 272.12,
+     "end": 272.4
+    },
+    {
+     "w": "crown",
+     "start": 272.4,
+     "end": 272.66
+    },
+    {
+     "w": "a",
+     "start": 272.66,
+     "end": 272.88
+    },
+    {
+     "w": "winner",
+     "start": 272.88,
+     "end": 273.06
+    },
+    {
+     "w": "either.",
+     "start": 273.06,
+     "end": 273.44
+    }
+   ]
+  },
+  {
+   "start": 274.08,
+   "end": 277.42,
+   "text": "Texas charges up to 8.25% combined.",
+   "words": [
+    {
+     "w": "Texas",
+     "start": 274.04,
+     "end": 274.36
+    },
+    {
+     "w": "charges",
+     "start": 274.36,
+     "end": 274.92
+    },
+    {
+     "w": "up",
+     "start": 274.92,
+     "end": 275.14
+    },
+    {
+     "w": "to",
+     "start": 275.14,
+     "end": 275.26
+    },
+    {
+     "w": "8",
+     "start": 275.26,
+     "end": 275.46
+    },
+    {
+     "w": ".25",
+     "start": 275.46,
+     "end": 276.3
+    },
+    {
+     "w": "%",
+     "start": 276.3,
+     "end": 276.8
+    },
+    {
+     "w": "combined.",
+     "start": 276.8,
+     "end": 277.42
+    }
+   ]
+  },
+  {
+   "start": 277.88,
+   "end": 281.32,
+   "text": "California starts at 7.25 before local taxes.",
+   "words": [
+    {
+     "w": "California",
+     "start": 277.88,
+     "end": 278.36
+    },
+    {
+     "w": "starts",
+     "start": 278.36,
+     "end": 278.72
+    },
+    {
+     "w": "at",
+     "start": 278.72,
+     "end": 278.92
+    },
+    {
+     "w": "7",
+     "start": 278.92,
+     "end": 279.2
+    },
+    {
+     "w": ".25",
+     "start": 279.2,
+     "end": 279.96
+    },
+    {
+     "w": "before",
+     "start": 279.96,
+     "end": 280.54
+    },
+    {
+     "w": "local",
+     "start": 280.54,
+     "end": 280.88
+    },
+    {
+     "w": "taxes.",
+     "start": 280.88,
+     "end": 281.32
+    }
+   ]
+  },
+  {
+   "start": 281.96,
+   "end": 283.8,
+   "text": "So the honest verdict has two columns.",
+   "words": [
+    {
+     "w": "So",
+     "start": 281.96,
+     "end": 282.14
+    },
+    {
+     "w": "the",
+     "start": 282.14,
+     "end": 282.28
+    },
+    {
+     "w": "honest",
+     "start": 282.28,
+     "end": 282.54
+    },
+    {
+     "w": "verdict",
+     "start": 282.54,
+     "end": 282.9
+    },
+    {
+     "w": "has",
+     "start": 282.9,
+     "end": 283.16
+    },
+    {
+     "w": "two",
+     "start": 283.16,
+     "end": 283.4
+    },
+    {
+     "w": "columns.",
+     "start": 283.4,
+     "end": 283.8
+    }
+   ]
+  },
+  {
+   "start": 284.52,
+   "end": 289.48,
+   "text": "Paycheck column, Texas, by $6,508 a year on this salary.",
+   "words": [
+    {
+     "w": "Paycheck",
+     "start": 284.52,
+     "end": 284.88
+    },
+    {
+     "w": "column,",
+     "start": 284.88,
+     "end": 285.34
+    },
+    {
+     "w": "Texas,",
+     "start": 285.82,
+     "end": 286.16
+    },
+    {
+     "w": "by",
+     "start": 286.48,
+     "end": 286.58
+    },
+    {
+     "w": "$6",
+     "start": 286.58,
+     "end": 286.94
+    },
+    {
+     "w": ",508",
+     "start": 286.94,
+     "end": 288.02
+    },
+    {
+     "w": "a",
+     "start": 288.02,
+     "end": 288.52
+    },
+    {
+     "w": "year",
+     "start": 288.52,
+     "end": 288.78
+    },
+    {
+     "w": "on",
+     "start": 288.78,
+     "end": 288.96
+    },
+    {
+     "w": "this",
+     "start": 288.96,
+     "end": 289.1
+    },
+    {
+     "w": "salary.",
+     "start": 289.1,
+     "end": 289.48
+    }
+   ]
+  },
+  {
+   "start": 289.98,
+   "end": 292.42,
+   "text": "Total cost column, it depends on housing.",
+   "words": [
+    {
+     "w": "Total",
+     "start": 289.98,
+     "end": 290.28
+    },
+    {
+     "w": "cost",
+     "start": 290.28,
+     "end": 290.62
+    },
+    {
+     "w": "column,",
+     "start": 290.62,
+     "end": 291.08
+    },
+    {
+     "w": "it",
+     "start": 291.32,
+     "end": 291.54
+    },
+    {
+     "w": "depends",
+     "start": 291.54,
+     "end": 291.76
+    },
+    {
+     "w": "on",
+     "start": 291.76,
+     "end": 292.0
+    },
+    {
+     "w": "housing.",
+     "start": 292.0,
+     "end": 292.42
+    }
+   ]
+  },
+  {
+   "start": 292.9,
+   "end": 296.1,
+   "text": "By in Texas, the property bill clause back a large chunk.",
+   "words": [
+    {
+     "w": "By",
+     "start": 292.9,
+     "end": 293.14
+    },
+    {
+     "w": "in",
+     "start": 293.14,
+     "end": 293.32
+    },
+    {
+     "w": "Texas,",
+     "start": 293.32,
+     "end": 293.68
+    },
+    {
+     "w": "the",
+     "start": 293.9,
+     "end": 294.0
+    },
+    {
+     "w": "property",
+     "start": 294.0,
+     "end": 294.32
+    },
+    {
+     "w": "bill",
+     "start": 294.32,
+     "end": 294.6
+    },
+    {
+     "w": "clause",
+     "start": 294.6,
+     "end": 294.9
+    },
+    {
+     "w": "back",
+     "start": 294.9,
+     "end": 295.16
+    },
+    {
+     "w": "a",
+     "start": 295.16,
+     "end": 295.34
+    },
+    {
+     "w": "large",
+     "start": 295.34,
+     "end": 295.68
+    },
+    {
+     "w": "chunk.",
+     "start": 295.68,
+     "end": 296.1
+    }
+   ]
+  },
+  {
+   "start": 296.56,
+   "end": 299.18,
+   "text": "Rent in either state, the paycheck gap mostly stands.",
+   "words": [
+    {
+     "w": "Rent",
+     "start": 296.56,
+     "end": 296.8
+    },
+    {
+     "w": "in",
+     "start": 296.8,
+     "end": 296.9
+    },
+    {
+     "w": "either",
+     "start": 296.9,
+     "end": 297.08
+    },
+    {
+     "w": "state,",
+     "start": 297.08,
+     "end": 297.42
+    },
+    {
+     "w": "the",
+     "start": 297.6,
+     "end": 297.64
+    },
+    {
+     "w": "paycheck",
+     "start": 297.64,
+     "end": 298.02
+    },
+    {
+     "w": "gap",
+     "start": 298.02,
+     "end": 298.3
+    },
+    {
+     "w": "mostly",
+     "start": 298.3,
+     "end": 298.74
+    },
+    {
+     "w": "stands.",
+     "start": 298.74,
+     "end": 299.18
+    }
+   ]
+  },
+  {
+   "start": 299.76,
+   "end": 302.02,
+   "text": "And one more honest check, cost of living.",
+   "words": [
+    {
+     "w": "And",
+     "start": 299.76,
+     "end": 299.94
+    },
+    {
+     "w": "one",
+     "start": 299.94,
+     "end": 300.08
+    },
+    {
+     "w": "more",
+     "start": 300.08,
+     "end": 300.28
+    },
+    {
+     "w": "honest",
+     "start": 300.28,
+     "end": 300.6
+    },
+    {
+     "w": "check,",
+     "start": 300.6,
+     "end": 301.0
+    },
+    {
+     "w": "cost",
+     "start": 301.32,
+     "end": 301.66
+    },
+    {
+     "w": "of",
+     "start": 301.66,
+     "end": 301.84
+    },
+    {
+     "w": "living.",
+     "start": 301.84,
+     "end": 302.02
+    }
+   ]
+  },
+  {
+   "start": 302.78,
+   "end": 309.46,
+   "text": "Housing, insurance, utilities, and commute can dwarf a $542 monthly tax gap in either direction.",
+   "words": [
+    {
+     "w": "Housing,",
+     "start": 302.78,
+     "end": 303.16
+    },
+    {
+     "w": "insurance,",
+     "start": 303.48,
+     "end": 303.88
+    },
+    {
+     "w": "utilities,",
+     "start": 304.24,
+     "end": 304.72
+    },
+    {
+     "w": "and",
+     "start": 304.98,
+     "end": 305.04
+    },
+    {
+     "w": "commute",
+     "start": 305.04,
+     "end": 305.44
+    },
+    {
+     "w": "can",
+     "start": 305.44,
+     "end": 305.7
+    },
+    {
+     "w": "dwarf",
+     "start": 305.7,
+     "end": 305.92
+    },
+    {
+     "w": "a",
+     "start": 305.92,
+     "end": 306.08
+    },
+    {
+     "w": "$542",
+     "start": 306.08,
+     "end": 307.26
+    },
+    {
+     "w": "monthly",
+     "start": 307.26,
+     "end": 307.82
+    },
+    {
+     "w": "tax",
+     "start": 307.82,
+     "end": 308.26
+    },
+    {
+     "w": "gap",
+     "start": 308.26,
+     "end": 308.68
+    },
+    {
+     "w": "in",
+     "start": 308.68,
+     "end": 308.84
+    },
+    {
+     "w": "either",
+     "start": 308.84,
+     "end": 309.02
+    },
+    {
+     "w": "direction.",
+     "start": 309.02,
+     "end": 309.46
+    }
+   ]
+  },
+  {
+   "start": 309.96,
+   "end": 312.68,
+   "text": "Nobody should move states for a pay stub line alone.",
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 309.96,
+     "end": 310.36
+    },
+    {
+     "w": "should",
+     "start": 310.36,
+     "end": 310.62
+    },
+    {
+     "w": "move",
+     "start": 310.62,
+     "end": 310.82
+    },
+    {
+     "w": "states",
+     "start": 310.82,
+     "end": 311.16
+    },
+    {
+     "w": "for",
+     "start": 311.16,
+     "end": 311.44
+    },
+    {
+     "w": "a",
+     "start": 311.44,
+     "end": 311.58
+    },
+    {
+     "w": "pay",
+     "start": 311.58,
+     "end": 311.76
+    },
+    {
+     "w": "stub",
+     "start": 311.76,
+     "end": 311.98
+    },
+    {
+     "w": "line",
+     "start": 311.98,
+     "end": 312.28
+    },
+    {
+     "w": "alone.",
+     "start": 312.28,
+     "end": 312.68
+    }
+   ]
+  },
+  {
+   "start": 313.2,
+   "end": 316.2,
+   "text": "But everybody should know which line is moving and by how much.",
+   "words": [
+    {
+     "w": "But",
+     "start": 313.2,
+     "end": 313.28
+    },
+    {
+     "w": "everybody",
+     "start": 313.28,
+     "end": 313.58
+    },
+    {
+     "w": "should",
+     "start": 313.58,
+     "end": 313.98
+    },
+    {
+     "w": "know",
+     "start": 313.98,
+     "end": 314.14
+    },
+    {
+     "w": "which",
+     "start": 314.14,
+     "end": 314.36
+    },
+    {
+     "w": "line",
+     "start": 314.36,
+     "end": 314.64
+    },
+    {
+     "w": "is",
+     "start": 314.64,
+     "end": 314.92
+    },
+    {
+     "w": "moving",
+     "start": 314.92,
+     "end": 315.24
+    },
+    {
+     "w": "and",
+     "start": 315.24,
+     "end": 315.46
+    },
+    {
+     "w": "by",
+     "start": 315.46,
+     "end": 315.64
+    },
+    {
+     "w": "how",
+     "start": 315.64,
+     "end": 315.86
+    },
+    {
+     "w": "much.",
+     "start": 315.86,
+     "end": 316.2
+    }
+   ]
+  },
+  {
+   "start": 316.7,
+   "end": 317.36,
+   "text": "Now you do.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 316.7,
+     "end": 316.92
+    },
+    {
+     "w": "you",
+     "start": 316.92,
+     "end": 317.16
+    },
+    {
+     "w": "do.",
+     "start": 317.16,
+     "end": 317.36
+    }
+   ]
+  },
+  {
+   "start": 317.96,
+   "end": 322.58,
+   "text": "Run your own trace in 20 minutes, pull your latest stub, find federal withholding,",
+   "words": [
+    {
+     "w": "Run",
+     "start": 317.96,
+     "end": 318.1
+    },
+    {
+     "w": "your",
+     "start": 318.1,
+     "end": 318.28
+    },
+    {
+     "w": "own",
+     "start": 318.28,
+     "end": 318.46
+    },
+    {
+     "w": "trace",
+     "start": 318.46,
+     "end": 318.7
+    },
+    {
+     "w": "in",
+     "start": 318.7,
+     "end": 318.9
+    },
+    {
+     "w": "20",
+     "start": 318.9,
+     "end": 319.16
+    },
+    {
+     "w": "minutes,",
+     "start": 319.16,
+     "end": 319.44
+    },
+    {
+     "w": "pull",
+     "start": 319.8,
+     "end": 320.02
+    },
+    {
+     "w": "your",
+     "start": 320.02,
+     "end": 320.16
+    },
+    {
+     "w": "latest",
+     "start": 320.16,
+     "end": 320.42
+    },
+    {
+     "w": "stub,",
+     "start": 320.42,
+     "end": 320.78
+    },
+    {
+     "w": "find",
+     "start": 321.24,
+     "end": 321.58
+    },
+    {
+     "w": "federal",
+     "start": 321.58,
+     "end": 321.9
+    },
+    {
+     "w": "withholding,",
+     "start": 321.9,
+     "end": 322.58
+    }
+   ]
+  },
+  {
+   "start": 322.7,
+   "end": 325.42,
+   "text": "FICA, and any state line or SDI line.",
+   "words": [
+    {
+     "w": "FICA,",
+     "start": 322.7,
+     "end": 322.94
+    },
+    {
+     "w": "and",
+     "start": 323.26,
+     "end": 323.34
+    },
+    {
+     "w": "any",
+     "start": 323.34,
+     "end": 323.48
+    },
+    {
+     "w": "state",
+     "start": 323.48,
+     "end": 323.72
+    },
+    {
+     "w": "line",
+     "start": 323.72,
+     "end": 324.1
+    },
+    {
+     "w": "or",
+     "start": 324.1,
+     "end": 324.42
+    },
+    {
+     "w": "SDI",
+     "start": 324.42,
+     "end": 324.9
+    },
+    {
+     "w": "line.",
+     "start": 324.9,
+     "end": 325.42
+    }
+   ]
+  },
+  {
+   "start": 325.84,
+   "end": 329.52,
+   "text": "Write three numbers, gross federal plus FICA, state layer.",
+   "words": [
+    {
+     "w": "Write",
+     "start": 325.84,
+     "end": 326.14
+    },
+    {
+     "w": "three",
+     "start": 326.14,
+     "end": 326.42
+    },
+    {
+     "w": "numbers,",
+     "start": 326.42,
+     "end": 326.76
+    },
+    {
+     "w": "gross",
+     "start": 327.24,
+     "end": 327.48
+    },
+    {
+     "w": "federal",
+     "start": 327.48,
+     "end": 328.0
+    },
+    {
+     "w": "plus",
+     "start": 328.0,
+     "end": 328.32
+    },
+    {
+     "w": "FICA,",
+     "start": 328.32,
+     "end": 328.7
+    },
+    {
+     "w": "state",
+     "start": 328.92,
+     "end": 329.14
+    },
+    {
+     "w": "layer.",
+     "start": 329.14,
+     "end": 329.52
+    }
+   ]
+  },
+  {
+   "start": 330.08,
+   "end": 332.76,
+   "text": "The distance between the second and third is your personal gap.",
+   "words": [
+    {
+     "w": "The",
+     "start": 329.86,
+     "end": 330.14
+    },
+    {
+     "w": "distance",
+     "start": 330.14,
+     "end": 330.4
+    },
+    {
+     "w": "between",
+     "start": 330.4,
+     "end": 330.76
+    },
+    {
+     "w": "the",
+     "start": 330.76,
+     "end": 330.94
+    },
+    {
+     "w": "second",
+     "start": 330.94,
+     "end": 331.2
+    },
+    {
+     "w": "and",
+     "start": 331.2,
+     "end": 331.36
+    },
+    {
+     "w": "third",
+     "start": 331.36,
+     "end": 331.62
+    },
+    {
+     "w": "is",
+     "start": 331.62,
+     "end": 331.88
+    },
+    {
+     "w": "your",
+     "start": 331.88,
+     "end": 332.02
+    },
+    {
+     "w": "personal",
+     "start": 332.02,
+     "end": 332.44
+    },
+    {
+     "w": "gap.",
+     "start": 332.44,
+     "end": 332.76
+    }
+   ]
+  },
+  {
+   "start": 333.16,
+   "end": 337.54,
+   "text": "If you are comparing two job offers in different states, never compare gross salaries.",
+   "words": [
+    {
+     "w": "If",
+     "start": 333.16,
+     "end": 333.36
+    },
+    {
+     "w": "you",
+     "start": 333.36,
+     "end": 333.46
+    },
+    {
+     "w": "are",
+     "start": 333.46,
+     "end": 333.56
+    },
+    {
+     "w": "comparing",
+     "start": 333.56,
+     "end": 333.96
+    },
+    {
+     "w": "two",
+     "start": 333.96,
+     "end": 334.24
+    },
+    {
+     "w": "job",
+     "start": 334.24,
+     "end": 334.6
+    },
+    {
+     "w": "offers",
+     "start": 334.6,
+     "end": 334.92
+    },
+    {
+     "w": "in",
+     "start": 334.92,
+     "end": 335.16
+    },
+    {
+     "w": "different",
+     "start": 335.16,
+     "end": 335.38
+    },
+    {
+     "w": "states,",
+     "start": 335.38,
+     "end": 335.88
+    },
+    {
+     "w": "never",
+     "start": 336.12,
+     "end": 336.3
+    },
+    {
+     "w": "compare",
+     "start": 336.3,
+     "end": 336.68
+    },
+    {
+     "w": "gross",
+     "start": 336.68,
+     "end": 337.04
+    },
+    {
+     "w": "salaries.",
+     "start": 337.04,
+     "end": 337.54
+    }
+   ]
+  },
+  {
+   "start": 338.16,
+   "end": 341.62,
+   "text": "Compare take home after layer three, then run housing costs.",
+   "words": [
+    {
+     "w": "Compare",
+     "start": 338.16,
+     "end": 338.46
+    },
+    {
+     "w": "take",
+     "start": 338.46,
+     "end": 338.78
+    },
+    {
+     "w": "home",
+     "start": 338.78,
+     "end": 339.06
+    },
+    {
+     "w": "after",
+     "start": 339.06,
+     "end": 339.36
+    },
+    {
+     "w": "layer",
+     "start": 339.36,
+     "end": 339.6
+    },
+    {
+     "w": "three,",
+     "start": 339.6,
+     "end": 339.98
+    },
+    {
+     "w": "then",
+     "start": 340.28,
+     "end": 340.42
+    },
+    {
+     "w": "run",
+     "start": 340.42,
+     "end": 340.62
+    },
+    {
+     "w": "housing",
+     "start": 340.62,
+     "end": 341.12
+    },
+    {
+     "w": "costs.",
+     "start": 341.12,
+     "end": 341.62
+    }
+   ]
+  },
+  {
+   "start": 342.12,
+   "end": 347.44,
+   "text": "And if you are already in the high tax column, the raised math from earlier is your negotiating floor.",
+   "words": [
+    {
+     "w": "And",
+     "start": 342.12,
+     "end": 342.32
+    },
+    {
+     "w": "if",
+     "start": 342.32,
+     "end": 342.42
+    },
+    {
+     "w": "you",
+     "start": 342.42,
+     "end": 342.54
+    },
+    {
+     "w": "are",
+     "start": 342.54,
+     "end": 342.68
+    },
+    {
+     "w": "already",
+     "start": 342.68,
+     "end": 343.04
+    },
+    {
+     "w": "in",
+     "start": 343.04,
+     "end": 343.2
+    },
+    {
+     "w": "the",
+     "start": 343.2,
+     "end": 343.3
+    },
+    {
+     "w": "high",
+     "start": 343.3,
+     "end": 343.44
+    },
+    {
+     "w": "tax",
+     "start": 343.44,
+     "end": 343.68
+    },
+    {
+     "w": "column,",
+     "start": 343.68,
+     "end": 344.18
+    },
+    {
+     "w": "the",
+     "start": 344.64,
+     "end": 344.72
+    },
+    {
+     "w": "raised",
+     "start": 344.72,
+     "end": 344.96
+    },
+    {
+     "w": "math",
+     "start": 344.96,
+     "end": 345.32
+    },
+    {
+     "w": "from",
+     "start": 345.32,
+     "end": 345.56
+    },
+    {
+     "w": "earlier",
+     "start": 345.56,
+     "end": 345.98
+    },
+    {
+     "w": "is",
+     "start": 345.98,
+     "end": 346.22
+    },
+    {
+     "w": "your",
+     "start": 346.22,
+     "end": 346.36
+    },
+    {
+     "w": "negotiating",
+     "start": 346.36,
+     "end": 346.92
+    },
+    {
+     "w": "floor.",
+     "start": 346.92,
+     "end": 347.44
+    }
+   ]
+  },
+  {
+   "start": 348.12,
+   "end": 351.34,
+   "text": "Matching take home may need roughly 11,000 more gross.",
+   "words": [
+    {
+     "w": "Matching",
+     "start": 348.12,
+     "end": 348.54
+    },
+    {
+     "w": "take",
+     "start": 348.54,
+     "end": 348.74
+    },
+    {
+     "w": "home",
+     "start": 348.74,
+     "end": 349.06
+    },
+    {
+     "w": "may",
+     "start": 349.06,
+     "end": 349.24
+    },
+    {
+     "w": "need",
+     "start": 349.24,
+     "end": 349.48
+    },
+    {
+     "w": "roughly",
+     "start": 349.48,
+     "end": 349.78
+    },
+    {
+     "w": "11",
+     "start": 349.78,
+     "end": 350.22
+    },
+    {
+     "w": ",000",
+     "start": 350.22,
+     "end": 350.78
+    },
+    {
+     "w": "more",
+     "start": 350.78,
+     "end": 350.98
+    },
+    {
+     "w": "gross.",
+     "start": 350.98,
+     "end": 351.34
+    }
+   ]
+  },
+  {
+   "start": 351.92,
+   "end": 356.32,
+   "text": "These are 2026 bullparks for a single filer with no pre-tax deductions.",
+   "words": [
+    {
+     "w": "These",
+     "start": 351.92,
+     "end": 352.16
+    },
+    {
+     "w": "are",
+     "start": 352.16,
+     "end": 352.28
+    },
+    {
+     "w": "2026",
+     "start": 352.28,
+     "end": 353.12
+    },
+    {
+     "w": "bullparks",
+     "start": 353.12,
+     "end": 353.72
+    },
+    {
+     "w": "for",
+     "start": 353.72,
+     "end": 353.9
+    },
+    {
+     "w": "a",
+     "start": 353.9,
+     "end": 354.0
+    },
+    {
+     "w": "single",
+     "start": 354.0,
+     "end": 354.24
+    },
+    {
+     "w": "filer",
+     "start": 354.24,
+     "end": 354.76
+    },
+    {
+     "w": "with",
+     "start": 354.76,
+     "end": 354.92
+    },
+    {
+     "w": "no",
+     "start": 354.92,
+     "end": 355.12
+    },
+    {
+     "w": "pre",
+     "start": 355.12,
+     "end": 355.36
+    },
+    {
+     "w": "-tax",
+     "start": 355.36,
+     "end": 355.76
+    },
+    {
+     "w": "deductions.",
+     "start": 355.76,
+     "end": 356.32
+    }
+   ]
+  },
+  {
+   "start": 357.04,
+   "end": 362.72,
+   "text": "Filing status, credits, a 401k or a city tax can move your exact lines.",
+   "words": [
+    {
+     "w": "Filing",
+     "start": 356.99,
+     "end": 357.32
+    },
+    {
+     "w": "status,",
+     "start": 357.32,
+     "end": 357.78
+    },
+    {
+     "w": "credits,",
+     "start": 358.24,
+     "end": 358.42
+    },
+    {
+     "w": "a",
+     "start": 358.84,
+     "end": 359.0
+    },
+    {
+     "w": "401k",
+     "start": 359.0,
+     "end": 360.12
+    },
+    {
+     "w": "or",
+     "start": 360.12,
+     "end": 360.56
+    },
+    {
+     "w": "a",
+     "start": 360.56,
+     "end": 360.72
+    },
+    {
+     "w": "city",
+     "start": 360.72,
+     "end": 360.84
+    },
+    {
+     "w": "tax",
+     "start": 360.84,
+     "end": 361.14
+    },
+    {
+     "w": "can",
+     "start": 361.14,
+     "end": 361.42
+    },
+    {
+     "w": "move",
+     "start": 361.42,
+     "end": 361.62
+    },
+    {
+     "w": "your",
+     "start": 361.62,
+     "end": 361.76
+    },
+    {
+     "w": "exact",
+     "start": 361.76,
+     "end": 362.06
+    },
+    {
+     "w": "lines.",
+     "start": 362.06,
+     "end": 362.72
+    }
+   ]
+  },
+  {
+   "start": 363.18,
+   "end": 366.54,
+   "text": "Your pay stub beats every calculator, including this video.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 363.18,
+     "end": 363.38
+    },
+    {
+     "w": "pay",
+     "start": 363.38,
+     "end": 363.6
+    },
+    {
+     "w": "stub",
+     "start": 363.6,
+     "end": 363.92
+    },
+    {
+     "w": "beats",
+     "start": 363.92,
+     "end": 364.22
+    },
+    {
+     "w": "every",
+     "start": 364.22,
+     "end": 364.62
+    },
+    {
+     "w": "calculator,",
+     "start": 364.62,
+     "end": 365.22
+    },
+    {
+     "w": "including",
+     "start": 365.54,
+     "end": 365.82
+    },
+    {
+     "w": "this",
+     "start": 365.82,
+     "end": 366.18
+    },
+    {
+     "w": "video.",
+     "start": 366.18,
+     "end": 366.54
+    }
+   ]
+  },
+  {
+   "start": 367.16,
+   "end": 372.6,
+   "text": "Verify with your state tax agency and the IRS schedules before deciding anything real.",
+   "words": [
+    {
+     "w": "Verify",
+     "start": 367.16,
+     "end": 367.58
+    },
+    {
+     "w": "with",
+     "start": 367.58,
+     "end": 367.84
+    },
+    {
+     "w": "your",
+     "start": 367.84,
+     "end": 367.92
+    },
+    {
+     "w": "state",
+     "start": 367.92,
+     "end": 368.18
+    },
+    {
+     "w": "tax",
+     "start": 368.18,
+     "end": 368.56
+    },
+    {
+     "w": "agency",
+     "start": 368.56,
+     "end": 369.12
+    },
+    {
+     "w": "and",
+     "start": 369.12,
+     "end": 369.6
+    },
+    {
+     "w": "the",
+     "start": 369.6,
+     "end": 369.76
+    },
+    {
+     "w": "IRS",
+     "start": 369.76,
+     "end": 370.08
+    },
+    {
+     "w": "schedules",
+     "start": 370.08,
+     "end": 370.8
+    },
+    {
+     "w": "before",
+     "start": 370.8,
+     "end": 371.26
+    },
+    {
+     "w": "deciding",
+     "start": 371.26,
+     "end": 371.72
+    },
+    {
+     "w": "anything",
+     "start": 371.72,
+     "end": 372.18
+    },
+    {
+     "w": "real.",
+     "start": 372.18,
+     "end": 372.6
+    }
+   ]
+  },
+  {
+   "start": 373.22,
+   "end": 380.68,
+   "text": "Maya's choice, same job, same salary, two states, one state layer worth $6,508 a year on the stub.",
+   "words": [
+    {
+     "w": "Maya's",
+     "start": 373.22,
+     "end": 373.56
+    },
+    {
+     "w": "choice,",
+     "start": 373.56,
+     "end": 373.84
+    },
+    {
+     "w": "same",
+     "start": 374.36,
+     "end": 374.58
+    },
+    {
+     "w": "job,",
+     "start": 374.58,
+     "end": 375.0
+    },
+    {
+     "w": "same",
+     "start": 375.26,
+     "end": 375.42
+    },
+    {
+     "w": "salary,",
+     "start": 375.42,
+     "end": 375.86
+    },
+    {
+     "w": "two",
+     "start": 376.12,
+     "end": 376.22
+    },
+    {
+     "w": "states,",
+     "start": 376.22,
+     "end": 376.6
+    },
+    {
+     "w": "one",
+     "start": 376.98,
+     "end": 377.12
+    },
+    {
+     "w": "state",
+     "start": 377.12,
+     "end": 377.42
+    },
+    {
+     "w": "layer",
+     "start": 377.42,
+     "end": 377.72
+    },
+    {
+     "w": "worth",
+     "start": 377.72,
+     "end": 378.0
+    },
+    {
+     "w": "$6",
+     "start": 378.0,
+     "end": 378.34
+    },
+    {
+     "w": ",508",
+     "start": 378.34,
+     "end": 379.46
+    },
+    {
+     "w": "a",
+     "start": 379.46,
+     "end": 379.94
+    },
+    {
+     "w": "year",
+     "start": 379.94,
+     "end": 380.14
+    },
+    {
+     "w": "on",
+     "start": 380.14,
+     "end": 380.32
+    },
+    {
+     "w": "the",
+     "start": 380.32,
+     "end": 380.42
+    },
+    {
+     "w": "stub.",
+     "start": 380.42,
+     "end": 380.68
+    }
+   ]
+  },
+  {
+   "start": 381.28,
+   "end": 382.52,
+   "text": "Texas wins the paycheck.",
+   "words": [
+    {
+     "w": "Texas",
+     "start": 381.28,
+     "end": 381.58
+    },
+    {
+     "w": "wins",
+     "start": 381.58,
+     "end": 381.94
+    },
+    {
+     "w": "the",
+     "start": 381.94,
+     "end": 382.18
+    },
+    {
+     "w": "paycheck.",
+     "start": 382.18,
+     "end": 382.52
+    }
+   ]
+  },
+  {
+   "start": 383.24,
+   "end": 388.94,
+   "text": "California often wins on other things money buys quietly and Texas claws some back at the property line.",
+   "words": [
+    {
+     "w": "California",
+     "start": 383.24,
+     "end": 383.6
+    },
+    {
+     "w": "often",
+     "start": 383.6,
+     "end": 384.32
+    },
+    {
+     "w": "wins",
+     "start": 384.32,
+     "end": 384.54
+    },
+    {
+     "w": "on",
+     "start": 384.54,
+     "end": 384.76
+    },
+    {
+     "w": "other",
+     "start": 384.76,
+     "end": 384.94
+    },
+    {
+     "w": "things",
+     "start": 384.94,
+     "end": 385.22
+    },
+    {
+     "w": "money",
+     "start": 385.22,
+     "end": 385.52
+    },
+    {
+     "w": "buys",
+     "start": 385.52,
+     "end": 385.9
+    },
+    {
+     "w": "quietly",
+     "start": 385.9,
+     "end": 386.4
+    },
+    {
+     "w": "and",
+     "start": 386.4,
+     "end": 386.78
+    },
+    {
+     "w": "Texas",
+     "start": 386.78,
+     "end": 387.1
+    },
+    {
+     "w": "claws",
+     "start": 387.1,
+     "end": 387.5
+    },
+    {
+     "w": "some",
+     "start": 387.5,
+     "end": 387.76
+    },
+    {
+     "w": "back",
+     "start": 387.76,
+     "end": 387.94
+    },
+    {
+     "w": "at",
+     "start": 387.94,
+     "end": 388.1
+    },
+    {
+     "w": "the",
+     "start": 388.1,
+     "end": 388.18
+    },
+    {
+     "w": "property",
+     "start": 388.18,
+     "end": 388.5
+    },
+    {
+     "w": "line.",
+     "start": 388.5,
+     "end": 388.94
+    }
+   ]
+  },
+  {
+   "start": 389.3,
+   "end": 390.9,
+   "text": "Both statements are true at once.",
+   "words": [
+    {
+     "w": "Both",
+     "start": 389.3,
+     "end": 389.56
+    },
+    {
+     "w": "statements",
+     "start": 389.56,
+     "end": 390.02
+    },
+    {
+     "w": "are",
+     "start": 390.02,
+     "end": 390.22
+    },
+    {
+     "w": "true",
+     "start": 390.22,
+     "end": 390.48
+    },
+    {
+     "w": "at",
+     "start": 390.48,
+     "end": 390.6
+    },
+    {
+     "w": "once.",
+     "start": 390.6,
+     "end": 390.9
+    }
+   ]
+  },
+  {
+   "start": 391.4,
+   "end": 395.7,
+   "text": "That is exactly why the last video traced where 100,000 goes after the stub.",
+   "words": [
+    {
+     "w": "That",
+     "start": 391.4,
+     "end": 391.64
+    },
+    {
+     "w": "is",
+     "start": 391.64,
+     "end": 391.74
+    },
+    {
+     "w": "exactly",
+     "start": 391.74,
+     "end": 392.14
+    },
+    {
+     "w": "why",
+     "start": 392.14,
+     "end": 392.48
+    },
+    {
+     "w": "the",
+     "start": 392.48,
+     "end": 392.62
+    },
+    {
+     "w": "last",
+     "start": 392.62,
+     "end": 392.88
+    },
+    {
+     "w": "video",
+     "start": 392.88,
+     "end": 393.18
+    },
+    {
+     "w": "traced",
+     "start": 393.18,
+     "end": 393.6
+    },
+    {
+     "w": "where",
+     "start": 393.6,
+     "end": 393.78
+    },
+    {
+     "w": "100",
+     "start": 393.78,
+     "end": 394.12
+    },
+    {
+     "w": ",000",
+     "start": 394.12,
+     "end": 394.62
+    },
+    {
+     "w": "goes",
+     "start": 394.62,
+     "end": 394.82
+    },
+    {
+     "w": "after",
+     "start": 394.82,
+     "end": 395.26
+    },
+    {
+     "w": "the",
+     "start": 395.26,
+     "end": 395.44
+    },
+    {
+     "w": "stub.",
+     "start": 395.44,
+     "end": 395.7
+    }
+   ]
+  },
+  {
+   "start": 396.24,
+   "end": 400.08,
+   "text": "Structure first, fixed commitment second, unassigned money third.",
+   "words": [
+    {
+     "w": "Structure",
+     "start": 396.24,
+     "end": 396.58
+    },
+    {
+     "w": "first,",
+     "start": 396.58,
+     "end": 397.02
+    },
+    {
+     "w": "fixed",
+     "start": 397.42,
+     "end": 397.62
+    },
+    {
+     "w": "commitment",
+     "start": 397.62,
+     "end": 397.98
+    },
+    {
+     "w": "second,",
+     "start": 397.98,
+     "end": 398.46
+    },
+    {
+     "w": "unassigned",
+     "start": 398.92,
+     "end": 399.46
+    },
+    {
+     "w": "money",
+     "start": 399.46,
+     "end": 399.7
+    },
+    {
+     "w": "third.",
+     "start": 399.7,
+     "end": 400.08
+    }
+   ]
+  },
+  {
+   "start": 400.64,
+   "end": 407.44,
+   "text": "If this gap surprised you, subscribe next we run the same salary through 30, 50, and 150,000,",
+   "words": [
+    {
+     "w": "If",
+     "start": 400.64,
+     "end": 400.84
+    },
+    {
+     "w": "this",
+     "start": 400.84,
+     "end": 401.04
+    },
+    {
+     "w": "gap",
+     "start": 401.04,
+     "end": 401.22
+    },
+    {
+     "w": "surprised",
+     "start": 401.22,
+     "end": 401.82
+    },
+    {
+     "w": "you,",
+     "start": 401.82,
+     "end": 402.06
+    },
+    {
+     "w": "subscribe",
+     "start": 402.38,
+     "end": 402.64
+    },
+    {
+     "w": "next",
+     "start": 402.64,
+     "end": 403.06
+    },
+    {
+     "w": "we",
+     "start": 403.06,
+     "end": 403.24
+    },
+    {
+     "w": "run",
+     "start": 403.24,
+     "end": 403.38
+    },
+    {
+     "w": "the",
+     "start": 403.38,
+     "end": 403.54
+    },
+    {
+     "w": "same",
+     "start": 403.54,
+     "end": 403.82
+    },
+    {
+     "w": "salary",
+     "start": 403.82,
+     "end": 404.22
+    },
+    {
+     "w": "through",
+     "start": 404.22,
+     "end": 404.48
+    },
+    {
+     "w": "30,",
+     "start": 404.48,
+     "end": 404.94
+    },
+    {
+     "w": "50,",
+     "start": 405.38,
+     "end": 405.7
+    },
+    {
+     "w": "and",
+     "start": 405.98,
+     "end": 406.2
+    },
+    {
+     "w": "150",
+     "start": 406.2,
+     "end": 406.72
+    },
+    {
+     "w": ",000,",
+     "start": 406.72,
+     "end": 407.44
+    }
+   ]
+  },
+  {
+   "start": 407.7,
+   "end": 409.28,
+   "text": "and watch the gap change shape.",
+   "words": [
+    {
+     "w": "and",
+     "start": 407.7,
+     "end": 407.9
+    },
+    {
+     "w": "watch",
+     "start": 407.9,
+     "end": 408.1
+    },
+    {
+     "w": "the",
+     "start": 408.1,
+     "end": 408.34
+    },
+    {
+     "w": "gap",
+     "start": 408.34,
+     "end": 408.5
+    },
+    {
+     "w": "change",
+     "start": 408.5,
+     "end": 408.86
+    },
+    {
+     "w": "shape.",
+     "start": 408.86,
+     "end": 409.28
+    }
+   ]
+  },
+  {
+   "start": 409.28,
+   "end": 411.82,
+   "text": "Tell me your state and salary in the comments.",
+   "words": [
+    {
+     "w": "Tell",
+     "start": 409.28,
+     "end": 409.84
+    },
+    {
+     "w": "me",
+     "start": 409.84,
+     "end": 410.0
+    },
+    {
+     "w": "your",
+     "start": 410.0,
+     "end": 410.12
+    },
+    {
+     "w": "state",
+     "start": 410.12,
+     "end": 410.4
+    },
+    {
+     "w": "and",
+     "start": 410.4,
+     "end": 410.64
+    },
+    {
+     "w": "salary",
+     "start": 410.64,
+     "end": 411.04
+    },
+    {
+     "w": "in",
+     "start": 411.04,
+     "end": 411.32
+    },
+    {
+     "w": "the",
+     "start": 411.32,
+     "end": 411.42
+    },
+    {
+     "w": "comments.",
+     "start": 411.42,
+     "end": 411.82
+    }
+   ]
+  },
+  {
+   "start": 412.44,
+   "end": 417.0,
+   "text": "I will trace the closest match in a future episode using the same three layer method.",
+   "words": [
+    {
+     "w": "I",
+     "start": 412.44,
+     "end": 412.58
+    },
+    {
+     "w": "will",
+     "start": 412.58,
+     "end": 412.66
+    },
+    {
+     "w": "trace",
+     "start": 412.66,
+     "end": 412.9
+    },
+    {
+     "w": "the",
+     "start": 412.9,
+     "end": 413.12
+    },
+    {
+     "w": "closest",
+     "start": 413.12,
+     "end": 413.5
+    },
+    {
+     "w": "match",
+     "start": 413.5,
+     "end": 413.8
+    },
+    {
+     "w": "in",
+     "start": 413.8,
+     "end": 414.02
+    },
+    {
+     "w": "a",
+     "start": 414.02,
+     "end": 414.08
+    },
+    {
+     "w": "future",
+     "start": 414.08,
+     "end": 414.34
+    },
+    {
+     "w": "episode",
+     "start": 414.34,
+     "end": 414.9
+    },
+    {
+     "w": "using",
+     "start": 414.9,
+     "end": 415.52
+    },
+    {
+     "w": "the",
+     "start": 415.52,
+     "end": 415.74
+    },
+    {
+     "w": "same",
+     "start": 415.74,
+     "end": 416.02
+    },
+    {
+     "w": "three",
+     "start": 416.02,
+     "end": 416.34
+    },
+    {
+     "w": "layer",
+     "start": 416.34,
+     "end": 416.64
+    },
+    {
+     "w": "method.",
+     "start": 416.64,
+     "end": 417.0
+    }
+   ]
+  },
+  {
+   "start": 417.52,
+   "end": 421.56,
+   "text": "Same $100,000, two states, one layer that moves.",
+   "words": [
+    {
+     "w": "Same",
+     "start": 417.52,
+     "end": 417.76
+    },
+    {
+     "w": "$100",
+     "start": 417.76,
+     "end": 418.26
+    },
+    {
+     "w": ",000,",
+     "start": 418.26,
+     "end": 418.84
+    },
+    {
+     "w": "two",
+     "start": 419.32,
+     "end": 419.68
+    },
+    {
+     "w": "states,",
+     "start": 419.68,
+     "end": 420.04
+    },
+    {
+     "w": "one",
+     "start": 420.44,
+     "end": 420.7
+    },
+    {
+     "w": "layer",
+     "start": 420.7,
+     "end": 420.98
+    },
+    {
+     "w": "that",
+     "start": 420.98,
+     "end": 421.18
+    },
+    {
+     "w": "moves.",
+     "start": 421.18,
+     "end": 421.56
+    }
+   ]
+  },
+  {
+   "start": 422.02,
+   "end": 424.58,
+   "text": "Now you can read any paycheck in America the same way.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 422.02,
+     "end": 422.16
+    },
+    {
+     "w": "you",
+     "start": 422.16,
+     "end": 422.32
+    },
+    {
+     "w": "can",
+     "start": 422.32,
+     "end": 422.46
+    },
+    {
+     "w": "read",
+     "start": 422.46,
+     "end": 422.6
+    },
+    {
+     "w": "any",
+     "start": 422.6,
+     "end": 422.82
+    },
+    {
+     "w": "paycheck",
+     "start": 422.82,
+     "end": 423.22
+    },
+    {
+     "w": "in",
+     "start": 423.22,
+     "end": 423.46
+    },
+    {
+     "w": "America",
+     "start": 423.46,
+     "end": 423.8
+    },
+    {
+     "w": "the",
+     "start": 423.8,
+     "end": 424.06
+    },
+    {
+     "w": "same",
+     "start": 424.06,
+     "end": 424.3
+    },
+    {
+     "w": "way.",
+     "start": 424.3,
+     "end": 424.58
+    }
+   ]
+  },
+  {
+   "start": 425.16,
+   "end": 430.96,
+   "text": "Texas $79,180, California $72,672.",
+   "words": [
+    {
+     "w": "Texas",
+     "start": 425.16,
+     "end": 425.44
+    },
+    {
+     "w": "$79",
+     "start": 425.44,
+     "end": 426.08
+    },
+    {
+     "w": ",180,",
+     "start": 426.08,
+     "end": 427.18
+    },
+    {
+     "w": "California",
+     "start": 427.86,
+     "end": 428.36
+    },
+    {
+     "w": "$72",
+     "start": 428.36,
+     "end": 429.16
+    },
+    {
+     "w": ",672.",
+     "start": 429.16,
+     "end": 430.96
+    }
+   ]
+  },
+  {
+   "start": 431.28,
+   "end": 432.92,
+   "text": "The difference was never the job.",
+   "words": [
+    {
+     "w": "The",
+     "start": 431.28,
+     "end": 431.5
+    },
+    {
+     "w": "difference",
+     "start": 431.5,
+     "end": 431.8
+    },
+    {
+     "w": "was",
+     "start": 431.8,
+     "end": 432.04
+    },
+    {
+     "w": "never",
+     "start": 432.04,
+     "end": 432.32
+    },
+    {
+     "w": "the",
+     "start": 432.32,
+     "end": 432.52
+    },
+    {
+     "w": "job.",
+     "start": 432.52,
+     "end": 432.92
+    }
+   ]
+  },
+  {
+   "start": 433.4,
+   "end": 434.46,
+   "text": "It was the state layer.",
+   "words": [
+    {
+     "w": "It",
+     "start": 433.4,
+     "end": 433.5
+    },
+    {
+     "w": "was",
+     "start": 433.5,
+     "end": 433.66
+    },
+    {
+     "w": "the",
+     "start": 433.66,
+     "end": 433.82
+    },
+    {
+     "w": "state",
+     "start": 433.82,
+     "end": 434.1
+    },
+    {
+     "w": "layer.",
+     "start": 434.1,
+     "end": 434.46
+    }
+   ]
+  }
+ ]
+}

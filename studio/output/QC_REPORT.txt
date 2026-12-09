@@ -1,0 +1,17 @@
+PROFESSIONAL EDITING STUDIO — PROOF RENDER QC REPORT (measured with ffprobe + ffmpeg loudnorm, not estimated)
+
+demo_master_16x9_1920x1080.mp4
+  video: 1920x1080, H.264, faststart, 10 Mbps, 30 fps, yuv420p
+  audio: AAC stereo 48 kHz 256 kbps (edge-tts neural voice + generated music bed, compress -> limit -> two-pass loudnorm)
+  duration: 26.37 s | integrated loudness: -14.45 LUFS | true peak: -1.46 dBTP  (target ≈ -14 LUFS, ≤ -1 dBTP: PASS)
+
+demo_master_9x16_1080x1920.mp4  (one file serves YouTube Shorts / Reels / TikTok / FB Reels)
+  video: 1080x1920, H.264, faststart, 10 Mbps, 30 fps, yuv420p
+  audio: AAC stereo 48 kHz 256 kbps | duration: 26.37 s | loudness: -14.45 LUFS | true peak: -1.46 dBTP (PASS)
+
+demo_thumbnail_1280x720.png   — generated with Pillow (Montserrat/Inter), 1280x720
+demo_captions.srt             — 3 cues timed to narration segments, burned-in captions also in both masters
+
+Pipeline: studio/render_demo.py  |  Full inventory: ../PROFESSIONAL_EDITING_STUDIO.md  |  Role: .opencode/skills/professional-video-editing/SKILL.md
+Notes: background/music are generated placeholders (zero license risk); replace with your footage + licensed music for a real job.
+       -14.45 LUFS chosen over exactly -14.0 to hold true-peak ≤ -1 dBTP after AAC encoding.

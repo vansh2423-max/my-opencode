@@ -1,0 +1,18 @@
+# Big media NEVER enters regular Git (GitHub hard-blocks files >100 MB,
+# repo guidance <5 GB). See STORAGE.md. Final exports in studio/output/
+# may be committed via Git LFS (.gitattributes) - sparingly, quota counts
+# every version at full size.
+
+# Downloaded source footage (re-downloadable from its link anytime)
+studio/projects/*/input/*.mp4
+studio/projects/*/input/*.mov
+studio/projects/*/input/*.mkv
+
+# Render intermediates (auto-deleted by build scripts; cleaned by clean_big.sh)
+studio/projects/*/work/*.mp4
+studio/projects/*/work/*.wav
+studio/projects/*/work/segs/
+studio/projects/*/work/test_segs/
+studio/projects/*/work/*.png
+**/*.part
+__pycache__/

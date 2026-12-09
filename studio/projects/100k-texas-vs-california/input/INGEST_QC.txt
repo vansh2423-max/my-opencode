@@ -1,0 +1,8 @@
+INGEST QC — downloaded from https://gofile.io/d/Vm9Eg9pH (public folder, 1 file)
+file: 100K_Texas_vs_California_16x9_FINAL.mp4
+size: 420,588,636 bytes | MD5: 93beec0b222c13d419feed57987e4e95 (matches GoFile record exactly)
+video: H.264, 1920x1080, 30 fps, ~7.50 Mbps, yuv420p-class
+audio: AAC, 48 kHz, MONO, ~213 kbps
+duration: 435.667 s (7:15.7)
+loudness (ffmpeg loudnorm measured): integrated -14.75 LUFS, true peak -1.24 dBTP, LRA 1.9 LU
+notes: already broadcast-shaped 16:9 master; loudness close to -14 LUFS target; mono audio -> stereo dual-mono on any re-master.
