@@ -78,8 +78,11 @@ longer runtime deliberately; don't time-stretch silently.)
 - **Here (Tier A):** FFmpeg 6.1 (xfade, sidechaincompress, loudnorm, vidstab, frei0r), Pillow
   (kinetic type, maps, chips, parallax layers), MoviePy, OpenCV on demand (tracking), edge-tts +
   `tools/voiceover/`, faster-whisper (numpy-array input on py3.14), Inter/Montserrat.
-- **Tier B per project:** Remotion (React motion graphics at scale), Manim, auto-editor, Demucs,
-  DeepFilterNet, Real-ESRGAN/Upscayl, Piper/Kokoro offline TTS.
+- **Installed & verified:** Blender 4.0.2 (headless OK, CPU renders slow — short shots/handoff),
+  OpenCV 5.1, auto-editor 31.12, Manim 0.22.1, Piper offline TTS + en_US-lessac-medium voice
+  (`~/piper`, synth-verified), Remotion 4.0.549 (`studio/remotion-pkg`; approve esbuild install
+  script before rendering). **Not pre-installed:** Kokoro/Demucs/DeepFilterNet/Real-ESRGAN —
+  multi-GB torch stacks, CPU-impractical here; install per project only when needed.
 - **Tier C user machine:** Blender (3D envs, camera flights, motion-tracked object overlays,
   compositing — the "advanced" endgame for maps/3D), DaVinci Resolve (color/Fairlight),
   Shotcut/Kdenlive, Audacity/Ardour (SFX design), OBS. Blender here only via

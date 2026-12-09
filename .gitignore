@@ -16,3 +16,4 @@ studio/projects/*/work/test_segs/
 studio/projects/*/work/*.png
 **/*.part
 __pycache__/
+node_modules/
