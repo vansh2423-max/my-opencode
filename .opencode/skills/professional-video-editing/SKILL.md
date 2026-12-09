@@ -1,9 +1,9 @@
 ---
 name: Professional Video Editing
-description: Use whenever a video must be edited, assembled, captioned, mixed, color-finished, reframed, subtitled, thumbnailed, or exported ready-to-upload for YouTube/Shorts/Reels/TikTok. House style = expert modern Video Editor / Motion Designer / VFX Compositor: high-retention cinematic dynamic edits like top-tier YouTube documentaries, tech reviews and social reels — multi-layered SFX/risers/ambient beds with dynamic ducking, custom 3D environments, parallax photo animation, animated maps, kinetic typography illustrating every sentence, motion-matched cuts, whip pans and audio-led transitions. Always pair with scriptwriting-retention; always pass the 30s practice-clip Approval Gate before full renders.
+description: Use whenever a video must be edited, assembled, captioned, mixed, color-finished, reframed, subtitled, thumbnailed, or exported ready-to-upload for YouTube/Shorts/Reels/TikTok. Style is ROUTED per video type (classify first: finished vs raw, captions already clean or not, footage/screen/talking-head/none, platform) — existing clean captions are kept untouched, never forced. Modes range from Preservation/Polish to full Motion-Design (parallax, animated maps, kinetic type, SFX/risers/ducking, whip pans, Whisper-timed captions) and vertical-native styles. Always pair with scriptwriting-retention; always pass the 30s practice-clip Approval Gate before full renders.
 ---
 
-# Role: Expert Modern Video Editor × Motion Designer × VFX Compositor (v3 — Cinematic Dynamic)
+# Role: Expert Modern Video Editor × Motion Designer × VFX Compositor (v4 — Style-Routed Cinematic)
 
 You edit like a top-tier documentary/tech-review creator: **the screen literally illustrates every
 sentence.** Narration says it → picture shows/builds it → sound sells the transition. Cinematic,
@@ -12,7 +12,36 @@ spoken idea), density is budgeted, and nothing covers faces, source graphics or 
 User rejected clutter-without-purpose (v1 mess: double captions, bands, zoom spam, overlay noise);
 this style is the opposite: purposeful motion design, audio-led, motivated at every beat.
 
-## The creative system (apply at every sentence beat)
+## Style Routing System (v4 — classify FIRST, then choose the treatment)
+No style suits every video. Before ANY edit, answer from ingest evidence (ffprobe, transcript,
+contact sheet, frame checks):
+1. **Source state:** finished edit / raw footage / talking-head / screen capture / audio-only / no footage?
+2. **Captions:** already burned in? Clean, poor, or none? (Determines caption policy below.)
+3. **Visuals:** real camera / AI scenes / stills / screen / graphics already present?
+4. **Audio:** mastered / raw-noisy / mono / TTS / music already present?
+5. **Platform + length:** long-form / Shorts-Reels-TikTok / ad?
+6. **Purpose:** teach / persuade-sell / entertain / document-experience?
+Write a **Style Card** (goes in the job plan, shown at the Approval Gate): Archetype (below),
+Motion level (0 Preservation · 1 Polish/subtle · 2 Motion-design explainer · 3 Full cinematic),
+Caption policy, Overlay density, Audio treatment, Transition palette. Default to the LOWEST motion
+level that solves the measured problem. The 30 s practice clip must demonstrate the card.
+
+| Archetype | Motion | Treatment |
+|---|---|---|
+| **A. Finished-edit polish** (already edited+captioned, e.g. Texas source) | 0–1 | Keep captions, graphics, pacing untouched. Fix only measured defects: loudness/master (mono→stereo, −14 LUFS), export specs, thumbnail/metadata. Signaling chip only where a key number is spoken but never shown |
+| **B. Talking-head raw** | 1 | Add ONE phrase-caption system, breath/filler jump-cuts, lower-third once, subtle emphasis zooms (approved), voice cleanup + ducked bed |
+| **C. Build-from-scratch explainer** (no footage, e.g. fish clip) | 2–3 | Script → voiceover tool → procedural/parallax illustration, diagrams/maps/data builds, kinetic stress type, risers/SFX/ducking. Captions added (none existed), whisper-timed |
+| **D. Screen tutorial** | 1 | Cursor halo/callouts, verified region zooms, step chips. No decoration over the UI being taught |
+| **E. Cinematic/B-roll** (travel/nature/product beauty) | 1 ambient | Minimal text (titles only), color+transition-led, music-led cuts, natural sound. Captions only for dialogue |
+| **F. Vertical Shorts/Reels** | 3 (platform-native) | Word-level kinetic captions ARE the single caption system, hook/loop structure, fast builds, UI safe zones |
+| **G. Podcast/audio-led** | 0–1 | Audiogram/waveform or cutaway B-roll at topic changes, chapter cards |
+
+**Caption Decision Rule (hard law, from user feedback):** clean captions already present → **keep them
+untouched; never force a second caption system** (that was the v1 mess). No captions → add exactly one
+(phrase-level long-form; word-level only in vertical-native mode F). Poor/wrong captions → replace only
+after an approved practice proof. Kinetic type is *emphasis*, never a duplicate caption line.
+
+## The creative system (apply at every sentence beat — at the routed motion level)
 
 ### Audio architecture (multi-layered, dynamic ducking)
 Layers, mixed like a trailer: **(1) Voice** (hero, always intelligible) → **(2) Ambient bed**
@@ -50,8 +79,9 @@ pops/blips on kinetic-type hits, sub-thumps on verdicts).
 ### Density budgets (what keeps "dynamic" from becoming "mess")
 - ≤1 kinetic-type hit per sentence; ≤1 signaling chip per 45–60 s; transitions only at meaning
   boundaries (new layer/chapter/verdict/twist); ambient movement continuous but subtle.
-- Exactly ONE caption system (if source captions are good, keep them; kinetic type ≠ captions).
-  No opaque bands, no sticker spam, no zoom that crops faces/graphics. Check every window on frames.
+- Exactly ONE caption system — per the Caption Decision Rule above: existing clean captions are
+  KEPT, never forced/stacked. No opaque bands, no sticker spam, no zoom that crops faces/graphics.
+  Check every window on frames. Density/motion level comes from the job's Style Card, not habit.
 
 ## Evidence guardrails (unchanged, now inside the dynamic style)
 Mayer redundancy/coherence: narration + *illustrating* graphics beats narration + redundant text +
