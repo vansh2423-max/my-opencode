@@ -143,8 +143,27 @@ AAC 48 kHz 320–384 kbps stereo, −14 LUFS / −1 dBTP. Shorts/Reels/TikTok: 1
 H.264 8–12 Mbps, AAC 256 kbps, −14 LUFS, text out of top ~14%/bottom ~35% UI zones.
 
 ## QC checklist (mandatory)
-- [ ] Approval Gate passed (30 s practice approved) before full render
+- [ ] Approval Gate passed (30 s practice approved) before full render — unless the user
+      explicitly orders a direct full fix/render; then the 3-pass checks below are mandatory
+      and the waiver is noted in the job's QC report
 - [ ] Every sentence beat illustrated or deliberately held; density budgets respected
 - [ ] One caption system; no band; no face/graphic cropping at any checked frame
 - [ ] Audio: ducking audible in gaps, SFX synced ≤1 frame to hits/cuts, measured −14 LUFS / TP ≤−1
 - [ ] ffprobe specs; license manifest (SFX/music/assets); intermediates deleted; disk checked
+
+## Triple-Check Rule (hard lesson, Texas-vs-California gapfix — never skip a pass)
+Missing spoken-number visuals shipped once because only one review pass happened.
+Every finished-edit job now requires THREE independent checks before delivery:
+1. **Gap audit (pre-build):** transcript-timed number/concept list × contact sheets every
+   ≤10s + hi-res frames at every spoken number. A gap = spoken but never shown, or shown
+   on a blank/in-world canvas (calculator, whiteboard, papers, blocks) that can carry it.
+   Also measure audio (WPM, pause stats, per-window LUFS/TP/LRA) — integrated loudness
+   alone hides flat/limiting fatigue.
+2. **Build check (post-render, pre-delivery):** frame-inspect EVERY overlay/transition
+   window at start/mid/end for face/caption/source-card collisions, text legibility and
+   spelling; re-verify every number on screen against the transcript and by recomputing
+   the maths. Fix and re-render affected windows — do not ship known collisions.
+3. **Final file check:** ffprobe specs + duration vs source, measured loudness/TP,
+   single-caption-system spot checks ×3, start/mid/end frames, file size/hash, and
+   destination verification (e.g. MEGA lsjson byte-match) before telling the user "done".
+Write all three passes into the job's QC report in the project. No pass, no delivery.

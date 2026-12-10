@@ -8,6 +8,9 @@ studio/projects/*/input/*.mp4
 studio/projects/*/input/*.mov
 studio/projects/*/input/*.mkv
 
+# Final renders live in cloud storage (MEGA via studio/cloud.sh), never regular Git
+studio/projects/*/output/*.mp4
+
 # Render intermediates (auto-deleted by build scripts; cleaned by clean_big.sh)
 studio/projects/*/work/*.mp4
 studio/projects/*/work/*.wav
